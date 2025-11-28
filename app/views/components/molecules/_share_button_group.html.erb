@@ -16,14 +16,19 @@
       저장
     <% end %>
 
+    <%= render 'components/atoms/button', variant: 'social', size: 'md', social_type: 'instagram', data: { action: 'share#shareInstagram' } do %>
+      <%= render 'components/atoms/icon', name: 'brand-instagram', size: 'sm' %>
+      인스타
+    <% end %>
+
+    <%= render 'components/atoms/button', variant: 'social', size: 'md', social_type: 'tiktok', data: { action: 'share#shareTikTok' } do %>
+      <%= render 'components/atoms/icon', name: 'brand-tiktok', size: 'sm' %>
+      틱톡
+    <% end %>
+
     <%= render 'components/atoms/button', variant: 'social', size: 'md', social_type: 'kakao', data: { action: 'share#shareKakao' } do %>
       <%= render 'components/atoms/icon', name: 'message-circle', size: 'sm' %>
       카톡
-    <% end %>
-
-    <%= render 'components/atoms/button', variant: 'social', size: 'md', social_type: 'instagram', data: { action: 'share#shareInstagram' } do %>
-      <%= render 'components/atoms/icon', name: 'camera', size: 'sm' %>
-      인스타
     <% end %>
   </div>
 

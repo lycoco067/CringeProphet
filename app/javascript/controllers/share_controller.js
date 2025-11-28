@@ -143,6 +143,57 @@ export default class extends Controller {
     }
   }
 
+  // 틱톡 공유 (이미지 저장 후 틱톡 앱 열기)
+  async shareTikTok(event) {
+    event.preventDefault()
+
+    const card = this.findResultCard()
+    if (!card) {
+      this.showToast("결과 카드를 찾을 수 없습니다")
+      return
+    }
+
+    try {
+      this.showLoading(event.currentTarget)
+
+      const canvas = await html2canvas(card, {
+        scale: 2,
+        useCORS: true,
+        allowTaint: true,
+        backgroundColor: null,
+        logging: false
+      })
+
+      // 모바일에서 Web Share API 지원 시
+      if (navigator.share && navigator.canShare) {
+        const blob = await new Promise(resolve => canvas.toBlob(resolve, "image/png"))
+        const file = new File([blob], "cringe-prophet.png", { type: "image/png" })
+
+        if (navigator.canShare({ files: [file] })) {
+          await navigator.share({
+            files: [file],
+            title: "흑역사 예언자",
+            text: "AI가 예측한 나의 흑역사! #흑역사예언자 #CringeProphet #틱톡"
+          })
+          return
+        }
+      }
+
+      // Web Share API 미지원 시 이미지 저장
+      const link = document.createElement("a")
+      link.download = `cringe-prophet-${Date.now()}.png`
+      link.href = canvas.toDataURL("image/png")
+      link.click()
+
+      this.showToast("이미지를 저장했습니다. 틱톡에서 공유해주세요!")
+    } catch (error) {
+      console.error("틱톡 공유 실패:", error)
+      this.showToast("공유에 실패했습니다. 이미지를 저장 후 직접 공유해주세요.")
+    } finally {
+      this.hideLoading(event.currentTarget)
+    }
+  }
+
   // 링크 복사
   async copyLink(event) {
     event.preventDefault()

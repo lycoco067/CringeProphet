@@ -1,2 +1,2 @@
-web: bin/rails server -p 6000
+web: bin/rails server -p 7000
 worker: bin/rails solid_queue:start

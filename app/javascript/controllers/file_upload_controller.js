@@ -5,10 +5,44 @@ export default class extends Controller {
 
   connect() {
     this.setupDragAndDrop()
+    this.setupGlobalDropPrevention()
     // 원래 input의 name을 저장
     if (this.hasInputTarget) {
       this.inputName = this.inputTarget.name
     }
+  }
+
+  disconnect() {
+    this.removeGlobalDropPrevention()
+  }
+
+  setupGlobalDropPrevention() {
+    // 전체 문서 어디에 드롭해도 업로드 처리
+    this.boundGlobalDrop = this.handleGlobalDrop.bind(this)
+    this.boundGlobalDragOver = this.handleGlobalDragOver.bind(this)
+    document.addEventListener("drop", this.boundGlobalDrop, false)
+    document.addEventListener("dragover", this.boundGlobalDragOver, false)
+  }
+
+  removeGlobalDropPrevention() {
+    if (this.boundGlobalDrop) {
+      document.removeEventListener("drop", this.boundGlobalDrop, false)
+    }
+    if (this.boundGlobalDragOver) {
+      document.removeEventListener("dragover", this.boundGlobalDragOver, false)
+    }
+  }
+
+  handleGlobalDrop(e) {
+    e.preventDefault()
+    const files = e.dataTransfer.files
+    if (files.length > 0) {
+      this.processFile(files[0])
+    }
+  }
+
+  handleGlobalDragOver(e) {
+    e.preventDefault()
   }
 
   setupDragAndDrop() {
@@ -84,33 +118,42 @@ export default class extends Controller {
   }
 
   showPreview(file) {
-    // 파일과 inputName을 먼저 저장
+    // 파일 저장
     this.selectedFile = file
-    const inputName = this.inputName || this.inputTarget?.name || "prediction[image]"
 
     const reader = new FileReader()
     reader.onload = (e) => {
       this.element.classList.add("file-uploader-uploaded")
-      this.element.innerHTML = `
-        <div class="file-uploader-preview">
-          <img src="${e.target.result}" alt="업로드된 사진" class="file-uploader-image" />
-          <button type="button" class="file-uploader-change" data-action="file-upload#clear">
-            <i data-lucide="x" class="w-4 h-4"></i>
-            변경
-          </button>
-        </div>
-        <input type="file" name="${inputName}"
-               class="sr-only" data-file-upload-target="input"
-               data-action="change->file-upload#handleChange"
-               accept="image/jpeg,image/png,image/webp" />
+
+      // dropzone 숨기고 프리뷰 표시
+      const dropzone = this.element.querySelector('.file-uploader-dropzone')
+      if (dropzone) {
+        dropzone.style.display = 'none'
+      }
+
+      // 기존 프리뷰 제거
+      const existingPreview = this.element.querySelector('.file-uploader-preview')
+      if (existingPreview) {
+        existingPreview.remove()
+      }
+
+      // 프리뷰 추가
+      const preview = document.createElement('div')
+      preview.className = 'file-uploader-preview'
+      preview.innerHTML = `
+        <img src="${e.target.result}" alt="업로드된 사진" class="file-uploader-image" />
+        <button type="button" class="file-uploader-change" data-action="file-upload#clear">
+          <i data-lucide="x" class="w-4 h-4"></i>
+          변경
+        </button>
       `
+      this.element.insertBefore(preview, this.element.firstChild)
 
       // 파일 input에 파일 설정
       const dataTransfer = new DataTransfer()
       dataTransfer.items.add(this.selectedFile)
-      const newInput = this.element.querySelector('input[type="file"]')
-      if (newInput) {
-        newInput.files = dataTransfer.files
+      if (this.hasInputTarget) {
+        this.inputTarget.files = dataTransfer.files
       }
 
       // Lucide 아이콘 재초기화
@@ -123,25 +166,27 @@ export default class extends Controller {
 
   clear(e) {
     e.preventDefault()
+    e.stopPropagation()
     this.selectedFile = null
-    const inputName = this.inputName || "prediction[image]"
 
     this.element.classList.remove("file-uploader-uploaded")
-    this.element.innerHTML = `
-      <div class="file-uploader-dropzone" data-file-upload-target="dropzone">
-        <i data-lucide="upload" class="w-12 h-12 text-muted"></i>
-        <p class="file-uploader-text">사진을 여기에 드래그하거나</p>
-        <label class="file-uploader-label">
-          <button type="button" class="btn btn-secondary btn-sm">파일 선택</button>
-          <input type="file" name="${inputName}"
-                 accept="image/jpeg,image/png,image/webp"
-                 class="file-uploader-input"
-                 data-file-upload-target="input"
-                 data-action="change->file-upload#handleChange" />
-        </label>
-        <p class="file-uploader-hint">JPG, PNG (최대 10MB)</p>
-      </div>
-    `
+
+    // 프리뷰 제거
+    const preview = this.element.querySelector('.file-uploader-preview')
+    if (preview) {
+      preview.remove()
+    }
+
+    // dropzone 다시 표시
+    const dropzone = this.element.querySelector('.file-uploader-dropzone')
+    if (dropzone) {
+      dropzone.style.display = 'flex'
+    }
+
+    // input 초기화
+    if (this.hasInputTarget) {
+      this.inputTarget.value = ''
+    }
 
     this.setupDragAndDrop()
 

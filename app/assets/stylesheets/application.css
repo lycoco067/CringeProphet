@@ -358,3 +358,71 @@
 .share-section-retry {
   padding: 0 var(--spacing-4);
 }
+
+/* =============================================
+   Social Share Button Styles
+   ============================================= */
+
+.btn-social {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--spacing-2);
+  padding: var(--spacing-3) var(--spacing-4);
+  border-radius: var(--radius-lg);
+  font-weight: 500;
+  transition: all var(--transition-default) ease;
+}
+
+.btn-social-save {
+  background: var(--color-surface-lighter);
+  color: var(--color-text);
+}
+
+.btn-social-save:hover {
+  background: var(--color-surface);
+}
+
+.btn-social-instagram {
+  background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888);
+  color: white;
+}
+
+.btn-social-instagram:hover {
+  opacity: 0.9;
+  transform: translateY(-1px);
+}
+
+.btn-social-tiktok {
+  background: #000000;
+  color: white;
+  position: relative;
+}
+
+.btn-social-tiktok::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  padding: 1px;
+  background: linear-gradient(45deg, #25f4ee, #fe2c55);
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+}
+
+.btn-social-tiktok:hover {
+  background: #1a1a1a;
+  transform: translateY(-1px);
+}
+
+.btn-social-kakao {
+  background: #fee500;
+  color: #000000;
+}
+
+.btn-social-kakao:hover {
+  background: #fdd800;
+  transform: translateY(-1px);
+}

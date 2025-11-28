@@ -10,19 +10,24 @@
   type ||= 'button'
   data ||= {}
   html_class ||= ''
+  social_type ||= nil
 
   classes = ['btn', "btn-#{size}", "btn-#{variant}"]
   classes << 'btn-full' if full_width
+  classes << "btn-social-#{social_type}" if social_type.present?
   classes << html_class if html_class.present?
 %>
 
 <%
   data_attrs = data.map { |key, value| "data-#{key.to_s.dasherize}=\"#{value}\"" }.join(' ')
   disabled_attr = (disabled || loading) ? 'disabled' : nil
+  has_block = local_assigns[:block] || block_given?
 %>
 <button type="<%= type %>" class="<%= classes.join(' ') %>" <%= disabled_attr %> <%= data_attrs.html_safe %>>
   <% if loading %>
     <span class="spinner spinner-sm spinner-white"></span>
+  <% elsif has_block %>
+    <%= yield %>
   <% else %>
     <% if icon && icon_position == 'left' %>
       <%= render 'components/atoms/icon', name: icon, size: 'md' %>

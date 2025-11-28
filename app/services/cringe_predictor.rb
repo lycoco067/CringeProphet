@@ -65,9 +65,9 @@ class CringePredictor
   def analyze_image
     response = @client.chat(
       parameters: {
-        model: "gpt-4o",
+        model: "gpt-4o-mini",
         messages: build_messages,
-        max_tokens: 2000,
+        max_tokens: 1500,
         response_format: { type: "json_object" }
       }
     )
@@ -229,10 +229,14 @@ class CringePredictor
   def image_data_url
     return nil unless @prediction.image.attached?
 
-    blob = @prediction.image.blob
-    data = blob.download
+    # 512px로 리사이즈하여 GPT 전송 속도 개선
+    variant = @prediction.image.variant(resize_to_limit: [512, 512])
+    processed = variant.processed
+
+    data = processed.download
+    content_type = @prediction.image.blob.content_type
     encoded = Base64.strict_encode64(data)
-    "data:#{blob.content_type};base64,#{encoded}"
+    "data:#{content_type};base64,#{encoded}"
   end
 
   def save_result(result)

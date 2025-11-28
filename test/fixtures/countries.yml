@@ -1,0 +1,15 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  code: MyString
+  name_ko: MyString
+  name_en: MyString
+  flag: MyString
+  locale: MyString
+
+two:
+  code: MyString
+  name_ko: MyString
+  name_en: MyString
+  flag: MyString
+  locale: MyString

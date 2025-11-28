@@ -5,6 +5,7 @@
   cringe_score ||= nil
   grade ||= nil
   predictions ||= []
+  roast_comment ||= nil
   html_class ||= ''
 
   # 등급별 색상
@@ -17,15 +18,25 @@
   }
   grade_color = grade_colors[grade.to_s] || 'gray'
 
-  # 등급별 라벨
+  # 등급별 라벨 (더 재미있게!)
   grade_labels = {
-    'sss' => '전설의 흑역사',
-    's' => '흑역사 장인',
-    'a' => '제법 민망함',
-    'b' => '평범한 흑역사',
-    'c' => '아직 멀었음'
+    'sss' => '역대급 흑역사 보유자',
+    's' => '흑역사 장인 인정',
+    'a' => '꽤 민망하셨겠네요 ㅋㅋ',
+    'b' => '평범한 흑역사 수준',
+    'c' => '의외로 평범했네?'
   }
   grade_label = grade_labels[grade.to_s] || '흑역사 측정 중'
+
+  # 점수별 리액션
+  score_reactions = {
+    900..1000 => '전설이다... 역사에 기록될 수준 🏆',
+    800..899 => '와 진짜 대단해... (안 좋은 의미로) 😱',
+    700..799 => '제법인데? ㅋㅋㅋㅋ 😂',
+    600..699 => '평범한 흑역사 보유자시군요 😅',
+    0..599 => '의외로 멀쩡하게 자랐네 🤔'
+  }
+  score_reaction = score_reactions.find { |range, _| range.include?(cringe_score.to_i) }&.last || ''
 
   classes = ['result-card']
   classes << html_class if html_class.present?
@@ -82,6 +93,12 @@
             size: 'lg'
         %>
       </div>
+      <% if score_reaction.present? %>
+        <p class="result-card-reaction"><%= score_reaction %></p>
+      <% end %>
+      <% if roast_comment.present? %>
+        <p class="result-card-roast">"<%= roast_comment %>"</p>
+      <% end %>
     </div>
   <% end %>
 

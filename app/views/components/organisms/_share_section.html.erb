@@ -6,6 +6,7 @@
   predictions ||= result&.dig(:predictions) || []
   cringe_score ||= nil
   grade ||= nil
+  roast_comment ||= nil
   share_url ||= request.original_url rescue ''
   retry_path ||= '/'
   html_class ||= ''
@@ -14,7 +15,7 @@
   classes << html_class if html_class.present?
 %>
 
-<div class="<%= classes.join(' ') %>" data-controller="share">
+<div class="<%= classes.join(' ') %>" data-controller="share" data-share-url="<%= share_url %>">
   <!-- Result Card Preview -->
   <div class="share-section-card fade-in-up">
     <%= render 'components/organisms/result_card',
@@ -23,15 +24,15 @@
         year: year,
         predictions: predictions,
         cringe_score: cringe_score,
-        grade: grade
+        grade: grade,
+        roast_comment: roast_comment
     %>
   </div>
 
   <!-- Share Buttons -->
   <div class="share-section-buttons fade-in-up delay-2">
     <%= render 'components/molecules/share_button_group',
-        share_url: share_url,
-        data: { controller: 'share' }
+        share_url: share_url
     %>
   </div>
 

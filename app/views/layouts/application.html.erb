@@ -21,11 +21,24 @@
     <link rel="apple-touch-icon" href="/icon.png">
 
     <%# Includes all stylesheet files in app/assets/stylesheets %>
-    <%= stylesheet_link_tag :app, "data-turbo-track": "reload" %>
+    <%= stylesheet_link_tag :app, "data-turbo-track": "reload", preload_links_header: false %>
     <%= javascript_importmap_tags %>
 
     <!-- Lucide Icons -->
     <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Kakao SDK for Social Sharing -->
+    <script src="https://t1.kakaocdn.net/kakao_js_sdk/2.7.2/kakao.min.js"></script>
+    <script>
+      // Kakao SDK 초기화
+      function initKakaoSDK() {
+        if (typeof Kakao !== 'undefined' && !Kakao.isInitialized()) {
+          Kakao.init('<%= ENV['KAKAO_CLIENT_ID'] || '2a431bdd1c54c547599a41e7dc72b3f3' %>');
+        }
+      }
+      document.addEventListener('DOMContentLoaded', initKakaoSDK);
+      document.addEventListener('turbo:load', initKakaoSDK);
+    </script>
   </head>
 
   <body>

@@ -8,7 +8,7 @@ class Prediction < ApplicationRecord
   enum :grade, { c: 0, b: 1, a: 2, s: 3, sss: 4 }
 
   # Validations
-  validates :age, presence: true, numericality: { only_integer: true, greater_than_or_equal_to: 5, less_than_or_equal_to: 30 }
+  validates :age, presence: true, numericality: { only_integer: true, greater_than_or_equal_to: 1, less_than_or_equal_to: 100 }
   validates :country, presence: true
   validates :image, presence: true, on: :create
 
@@ -45,9 +45,10 @@ class Prediction < ApplicationRecord
   before_validation :calculate_birth_year, if: -> { age.present? }
   before_save :calculate_grade, if: -> { cringe_score.present? && cringe_score_changed? }
 
-  # 출생년도 계산
+  # 출생년도 계산 (photo_year가 있으면 사용, 없으면 현재년도 기준)
   def calculate_birth_year
-    self.birth_year = Time.current.year - age
+    base_year = photo_year.presence || Time.current.year
+    self.birth_year = base_year - age
   end
 
   # 점수에 따른 등급 계산
@@ -89,6 +90,11 @@ class Prediction < ApplicationRecord
   # 흑역사 목록 (배열로 반환)
   def cringe_items
     parsed_result&.dig(:items) || []
+  end
+
+  # AI 총평 (roast_comment)
+  def roast_comment
+    parsed_result&.dig(:roast_comment)
   end
 
   # 분석 중인지 확인

@@ -20,6 +20,7 @@ class PredictionJob < ApplicationJob
   private
 
   def broadcast_result(prediction)
+    prediction.reload
     Turbo::StreamsChannel.broadcast_replace_to(
       "prediction_#{prediction.id}",
       target: "prediction_result",

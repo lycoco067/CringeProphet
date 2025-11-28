@@ -37,6 +37,6 @@ class PredictionsController < ApplicationController
   end
 
   def prediction_params
-    params.require(:prediction).permit(:image, :age, :country)
+    params.require(:prediction).permit(:image, :age, :country, :photo_year)
   end
 end

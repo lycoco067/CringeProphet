@@ -10,7 +10,7 @@
 #
 # It's strongly recommended that you check this file into your version control system.
 
-ActiveRecord::Schema[8.1].define(version: 2025_11_28_053408) do
+ActiveRecord::Schema[8.1].define(version: 2025_11_28_082057) do
   create_table "active_storage_attachments", force: :cascade do |t|
     t.bigint "blob_id", null: false
     t.datetime "created_at", null: false
@@ -39,6 +39,18 @@ ActiveRecord::Schema[8.1].define(version: 2025_11_28_053408) do
     t.index ["blob_id", "variation_digest"], name: "index_active_storage_variant_records_uniqueness", unique: true
   end
 
+  create_table "countries", force: :cascade do |t|
+    t.string "code"
+    t.datetime "created_at", null: false
+    t.string "flag"
+    t.string "locale"
+    t.string "name_en"
+    t.string "name_ko"
+    t.datetime "updated_at", null: false
+    t.index ["code"], name: "index_countries_on_code", unique: true
+    t.index ["locale"], name: "index_countries_on_locale"
+  end
+
   create_table "predictions", force: :cascade do |t|
     t.integer "age", null: false
     t.integer "birth_year"
@@ -47,6 +59,7 @@ ActiveRecord::Schema[8.1].define(version: 2025_11_28_053408) do
     t.integer "cringe_score"
     t.integer "grade"
     t.string "locale", default: "ko"
+    t.integer "photo_year"
     t.text "result_text"
     t.integer "status", default: 0, null: false
     t.datetime "updated_at", null: false

@@ -10,6 +10,7 @@ export default class extends Controller {
 
   connect() {
     this.shareUrl = this.element.dataset.shareUrl || window.location.href
+    this.isSharing = false // 공유 진행 중 플래그
   }
 
   // 이미지로 저장
@@ -65,12 +66,15 @@ export default class extends Controller {
         return
       }
 
+      // 기본 OG 이미지 URL 사용 (실제 이미지 URL이 필요)
+      const defaultImageUrl = `${window.location.origin}/og-image.png`
+
       Kakao.Share.sendDefault({
         objectType: "feed",
         content: {
-          title: "나의 흑역사 예언 결과",
-          description: "AI가 예측한 나의 흑역사를 확인해보세요!",
-          imageUrl: await this.getCardImageUrl(),
+          title: "흑역사 예언자 - 나의 흑역사 예언 결과",
+          description: "AI가 예측한 나의 흑역사를 확인해보세요! 당신의 과거에는 어떤 흑역사가 숨어있을까요?",
+          imageUrl: defaultImageUrl,
           link: {
             mobileWebUrl: this.shareUrl,
             webUrl: this.shareUrl
@@ -86,6 +90,8 @@ export default class extends Controller {
           }
         ]
       })
+
+      this.showToast("카카오톡 공유창이 열립니다!")
     } catch (error) {
       console.error("카카오 공유 실패:", error)
       this.shareViaUrl("kakao")
@@ -96,6 +102,12 @@ export default class extends Controller {
   async shareInstagram(event) {
     event.preventDefault()
 
+    // 이미 공유 진행 중이면 무시
+    if (this.isSharing) {
+      this.showToast("공유가 진행 중입니다. 잠시 기다려주세요.")
+      return
+    }
+
     const card = this.findResultCard()
     if (!card) {
       this.showToast("결과 카드를 찾을 수 없습니다")
@@ -103,6 +115,7 @@ export default class extends Controller {
     }
 
     try {
+      this.isSharing = true
       this.showLoading(event.currentTarget)
 
       const canvas = await html2canvas(card, {
@@ -136,9 +149,14 @@ export default class extends Controller {
 
       this.showToast("이미지를 저장했습니다. 인스타그램에서 공유해주세요!")
     } catch (error) {
+      // 사용자가 공유를 취소한 경우 (AbortError) 또는 이전 공유가 진행 중인 경우 (InvalidStateError)는 무시
+      if (error.name === "AbortError" || error.name === "InvalidStateError") {
+        return
+      }
       console.error("인스타그램 공유 실패:", error)
       this.showToast("공유에 실패했습니다. 이미지를 저장 후 직접 공유해주세요.")
     } finally {
+      this.isSharing = false
       this.hideLoading(event.currentTarget)
     }
   }
@@ -147,6 +165,12 @@ export default class extends Controller {
   async shareTikTok(event) {
     event.preventDefault()
 
+    // 이미 공유 진행 중이면 무시
+    if (this.isSharing) {
+      this.showToast("공유가 진행 중입니다. 잠시 기다려주세요.")
+      return
+    }
+
     const card = this.findResultCard()
     if (!card) {
       this.showToast("결과 카드를 찾을 수 없습니다")
@@ -154,6 +178,7 @@ export default class extends Controller {
     }
 
     try {
+      this.isSharing = true
       this.showLoading(event.currentTarget)
 
       const canvas = await html2canvas(card, {
@@ -187,9 +212,14 @@ export default class extends Controller {
 
       this.showToast("이미지를 저장했습니다. 틱톡에서 공유해주세요!")
     } catch (error) {
+      // 사용자가 공유를 취소한 경우 (AbortError) 또는 이전 공유가 진행 중인 경우 (InvalidStateError)는 무시
+      if (error.name === "AbortError" || error.name === "InvalidStateError") {
+        return
+      }
       console.error("틱톡 공유 실패:", error)
       this.showToast("공유에 실패했습니다. 이미지를 저장 후 직접 공유해주세요.")
     } finally {
+      this.isSharing = false
       this.hideLoading(event.currentTarget)
     }
   }

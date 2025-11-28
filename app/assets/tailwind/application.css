@@ -886,7 +886,7 @@ body {
 
 .result-card {
   width: 100%;
-  max-width: 360px;
+  max-width: 100%;
   background: linear-gradient(180deg, var(--color-primary-700) 0%, var(--color-primary-900) 40%, var(--color-bg) 100%);
   border-radius: var(--radius-xl);
   padding: var(--spacing-6);
@@ -1051,7 +1051,7 @@ body {
 
 .page-container {
   min-height: 100vh;
-  max-width: 480px;
+  max-width: 100%;
   margin: 0 auto;
   padding: var(--spacing-6);
 }
@@ -1325,6 +1325,59 @@ body {
   color: var(--color-text-muted);
 }
 
+.age-selector-input {
+  width: 3ch;
+  font-size: var(--font-size-3xl);
+  font-weight: 700;
+  color: var(--color-primary-400);
+  background: transparent;
+  border: none;
+  border-bottom: 2px solid var(--color-primary-500);
+  text-align: center;
+  outline: none;
+  -moz-appearance: textfield;
+}
+
+.age-selector-input::-webkit-outer-spin-button,
+.age-selector-input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.age-selector-input:focus {
+  border-bottom-color: var(--color-accent-400);
+}
+
+.age-selector-year-input {
+  width: 5ch;
+  font-size: var(--font-size-base);
+  color: var(--color-text-muted);
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid var(--color-gray-600);
+  text-align: center;
+  outline: none;
+  -moz-appearance: textfield;
+}
+
+.age-selector-year-input::-webkit-outer-spin-button,
+.age-selector-year-input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.age-selector-year-input:focus {
+  border-bottom-color: var(--color-accent-400);
+  color: var(--color-text-secondary);
+}
+
+.age-selector-hint {
+  margin-top: var(--spacing-4);
+  font-size: var(--font-size-sm);
+  color: var(--color-primary-400);
+  text-align: center;
+}
+
 /* ============================================
    LOADING MESSAGE STYLES
    ============================================ */
@@ -1452,9 +1505,9 @@ body {
    ============================================ */
 
 .result-card-image-wrapper {
-  width: 100%;
-  aspect-ratio: 1;
-  margin-bottom: var(--spacing-6);
+  width: 200px;
+  height: 200px;
+  margin: 0 auto var(--spacing-6);
   overflow: hidden;
   border-radius: var(--radius-lg);
   box-shadow: var(--shadow-md);

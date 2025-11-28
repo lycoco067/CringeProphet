@@ -17,6 +17,9 @@ Rails.application.routes.draw do
   post "predict", to: "predictions#create", as: :predictions
   get "result/:id", to: "predictions#show", as: :prediction
 
+  # Countries API (autocomplete)
+  get "countries/search", to: "countries#search", as: :search_countries
+
   # Styleguide
   get "styleguide", to: "styleguide#index"
 end

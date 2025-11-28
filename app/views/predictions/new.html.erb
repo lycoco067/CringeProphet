@@ -53,11 +53,7 @@
       </div>
 
       <%= render 'components/molecules/age_selector',
-          value: 13,
-          min_age: 5,
-          max_age: 30,
-          name: 'prediction[age]',
-          data: { controller: 'age-selector' }
+          value: 30
       %>
 
       <div class="prediction-form-actions">
@@ -85,20 +81,63 @@
             text: '어디서 자랐어?'
         %>
 
+        <!-- Hidden input for actual country value -->
+        <input type="hidden"
+               name="prediction[country]"
+               value="kr"
+               data-country-selector-target="hiddenInput">
+
+        <!-- 주요 국가 그리드 -->
         <div class="country-grid">
-          <% Prediction::COUNTRIES.each do |code, info| %>
+          <% Prediction::COUNTRIES.except("other").each do |code, info| %>
             <label class="country-option" data-country-selector-target="option">
-              <%= f.radio_button :country, code,
-                  class: 'country-radio sr-only',
-                  data: { action: 'change->country-selector#select' },
-                  checked: code == 'kr'
-              %>
+              <input type="radio"
+                     name="country_selection"
+                     value="<%= code %>"
+                     class="country-radio sr-only"
+                     data-action="change->country-selector#select"
+                     <%= 'checked' if code == 'kr' %>>
               <div class="country-card">
                 <span class="country-flag"><%= info[:flag] %></span>
                 <span class="country-name"><%= info[:name] %></span>
               </div>
             </label>
           <% end %>
+
+          <!-- 기타 옵션 -->
+          <label class="country-option" data-country-selector-target="option">
+            <input type="radio"
+                   name="country_selection"
+                   value="other"
+                   class="country-radio sr-only"
+                   data-action="change->country-selector#select">
+            <div class="country-card country-card-other">
+              <span class="country-flag">🌍</span>
+              <span class="country-name">기타</span>
+            </div>
+          </label>
+        </div>
+
+        <!-- 선택된 국가 표시 (검색으로 선택 시) -->
+        <div class="selected-country-display hidden" data-country-selector-target="selectedDisplay">
+        </div>
+
+        <!-- 직접 입력 영역 (기타 선택 시 표시) -->
+        <div class="country-custom-input-wrapper hidden" data-country-selector-target="customInputWrapper">
+          <div class="country-search-container">
+            <div class="country-search-input-wrapper">
+              <i class="ti ti-search country-search-icon"></i>
+              <input type="text"
+                     class="country-search-input"
+                     placeholder="나라 이름을 검색하세요 (예: 독일, Germany)"
+                     data-country-selector-target="customInput"
+                     data-action="input->country-selector#onSearchInput"
+                     autocomplete="off">
+            </div>
+            <!-- 검색 결과 드롭다운 -->
+            <div class="country-search-results hidden" data-country-selector-target="searchResults">
+            </div>
+          </div>
         </div>
       </div>
 

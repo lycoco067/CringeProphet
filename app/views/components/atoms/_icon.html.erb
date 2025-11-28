@@ -1,0 +1,13 @@
+<%
+  name ||= 'circle'
+  size ||= 'md'
+  color ||= nil
+  html_class ||= ''
+
+  size_class = "icon-#{size}"
+  classes = [size_class, html_class].reject(&:blank?).join(' ')
+
+  style = color ? "color: #{color};" : nil
+%>
+
+<i data-lucide="<%= name %>" class="<%= classes %>"<%= " style=\"#{style}\"".html_safe if style %>></i>

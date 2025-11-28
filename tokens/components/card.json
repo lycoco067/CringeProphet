@@ -1,0 +1,69 @@
+{
+  "$schema": "https://design-tokens.org/schema",
+  "$description": "Card component tokens - profile cards, personality cards, content cards",
+  "component": {
+    "card": {
+      "base": {
+        "bg": { "$value": "{semantic.color.bg.surface}", "$type": "color" },
+        "border": { "$value": "{semantic.color.border.muted}", "$type": "color" },
+        "borderWidth": { "$value": "1px", "$type": "dimension" },
+        "radius": { "$value": "{radius.lg}", "$type": "borderRadius" },
+        "shadow": { "$value": "{semantic.shadow.card}", "$type": "boxShadow" },
+        "padding": { "$value": "{spacing.6}", "$type": "spacing" },
+        "transition": { "$value": "{semantic.transition.base}", "$type": "transition" }
+      },
+      "hover": {
+        "shadow": { "$value": "{semantic.shadow.card-hover}", "$type": "boxShadow" },
+        "transform": { "$value": "translateY(-2px)", "$type": "transform" }
+      },
+      "header": {
+        "padding": { "$value": "{spacing.4} {spacing.6}", "$type": "spacing" },
+        "borderBottom": { "$value": "1px solid {semantic.color.border.muted}", "$type": "border" }
+      },
+      "body": {
+        "padding": { "$value": "{spacing.6}", "$type": "spacing" }
+      },
+      "footer": {
+        "padding": { "$value": "{spacing.4} {spacing.6}", "$type": "spacing" },
+        "borderTop": { "$value": "1px solid {semantic.color.border.muted}", "$type": "border" },
+        "bg": { "$value": "{color.gray.50}", "$type": "color" }
+      },
+      "variants": {
+        "elevated": {
+          "shadow": { "$value": "{shadow.md}", "$type": "boxShadow" },
+          "border": { "$value": "none", "$type": "border" }
+        },
+        "outlined": {
+          "shadow": { "$value": "none", "$type": "boxShadow" },
+          "borderWidth": { "$value": "1px", "$type": "dimension" },
+          "border": { "$value": "{semantic.color.border.default}", "$type": "color" }
+        },
+        "flat": {
+          "shadow": { "$value": "none", "$type": "boxShadow" },
+          "border": { "$value": "none", "$type": "border" },
+          "bg": { "$value": "{color.gray.50}", "$type": "color" }
+        },
+        "personality": {
+          "$description": "16Personalities style type card",
+          "radius": { "$value": "{radius.xl}", "$type": "borderRadius" },
+          "padding": { "$value": "{spacing.8}", "$type": "spacing" },
+          "shadow": { "$value": "{shadow.base}", "$type": "boxShadow" }
+        }
+      },
+      "sizes": {
+        "sm": {
+          "padding": { "$value": "{spacing.4}", "$type": "spacing" },
+          "radius": { "$value": "{radius.md}", "$type": "borderRadius" }
+        },
+        "md": {
+          "padding": { "$value": "{spacing.6}", "$type": "spacing" },
+          "radius": { "$value": "{radius.lg}", "$type": "borderRadius" }
+        },
+        "lg": {
+          "padding": { "$value": "{spacing.8}", "$type": "spacing" },
+          "radius": { "$value": "{radius.xl}", "$type": "borderRadius" }
+        }
+      }
+    }
+  }
+}

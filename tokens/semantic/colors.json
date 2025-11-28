@@ -1,0 +1,167 @@
+{
+  "$schema": "https://design-tokens.org/schema",
+  "$description": "Semantic color tokens - purpose-driven color assignments",
+  "semantic": {
+    "color": {
+      "bg": {
+        "primary": {
+          "$value": "{color.white}",
+          "$type": "color",
+          "$description": "Main background"
+        },
+        "secondary": {
+          "$value": "{color.gray.50}",
+          "$type": "color",
+          "$description": "Alternate sections"
+        },
+        "surface": {
+          "$value": "{color.white}",
+          "$type": "color",
+          "$description": "Cards, panels"
+        },
+        "elevated": {
+          "$value": "{color.white}",
+          "$type": "color",
+          "$description": "Modals, dropdowns"
+        },
+        "muted": {
+          "$value": "{color.gray.100}",
+          "$type": "color",
+          "$description": "Disabled, inactive backgrounds"
+        },
+        "accent": {
+          "$value": "{color.primary.50}",
+          "$type": "color",
+          "$description": "Highlighted sections"
+        },
+        "inverse": {
+          "$value": "{color.gray.900}",
+          "$type": "color",
+          "$description": "Dark mode surfaces"
+        }
+      },
+      "text": {
+        "primary": {
+          "$value": "{color.gray.900}",
+          "$type": "color",
+          "$description": "Main text, headings"
+        },
+        "secondary": {
+          "$value": "{color.gray.600}",
+          "$type": "color",
+          "$description": "Body text"
+        },
+        "tertiary": {
+          "$value": "{color.gray.500}",
+          "$type": "color",
+          "$description": "Captions, meta"
+        },
+        "muted": {
+          "$value": "{color.gray.400}",
+          "$type": "color",
+          "$description": "Placeholders, disabled"
+        },
+        "inverse": {
+          "$value": "{color.white}",
+          "$type": "color",
+          "$description": "Text on dark backgrounds"
+        },
+        "accent": {
+          "$value": "{color.primary.600}",
+          "$type": "color",
+          "$description": "Links, emphasis"
+        },
+        "on-accent": {
+          "$value": "{color.white}",
+          "$type": "color",
+          "$description": "Text on accent backgrounds"
+        }
+      },
+      "border": {
+        "default": {
+          "$value": "{color.gray.200}",
+          "$type": "color",
+          "$description": "Default borders"
+        },
+        "muted": {
+          "$value": "{color.gray.100}",
+          "$type": "color",
+          "$description": "Subtle dividers"
+        },
+        "strong": {
+          "$value": "{color.gray.300}",
+          "$type": "color",
+          "$description": "Emphasized borders"
+        },
+        "focus": {
+          "$value": "{color.primary.500}",
+          "$type": "color",
+          "$description": "Focus state borders"
+        },
+        "error": {
+          "$value": "{color.status.error.main}",
+          "$type": "color"
+        }
+      },
+      "accent": {
+        "default": {
+          "$value": "{color.primary.500}",
+          "$type": "color",
+          "$description": "Primary accent"
+        },
+        "hover": {
+          "$value": "{color.primary.600}",
+          "$type": "color"
+        },
+        "active": {
+          "$value": "{color.primary.700}",
+          "$type": "color"
+        },
+        "muted": {
+          "$value": "{color.primary.100}",
+          "$type": "color"
+        }
+      },
+      "interactive": {
+        "default": {
+          "$value": "{color.primary.500}",
+          "$type": "color"
+        },
+        "hover": {
+          "$value": "{color.primary.600}",
+          "$type": "color"
+        },
+        "active": {
+          "$value": "{color.primary.700}",
+          "$type": "color"
+        },
+        "disabled": {
+          "$value": "{color.gray.300}",
+          "$type": "color"
+        }
+      },
+      "status": {
+        "success": {
+          "bg": { "$value": "{color.status.success.light}", "$type": "color" },
+          "text": { "$value": "{color.status.success.dark}", "$type": "color" },
+          "border": { "$value": "{color.status.success.main}", "$type": "color" }
+        },
+        "warning": {
+          "bg": { "$value": "{color.status.warning.light}", "$type": "color" },
+          "text": { "$value": "{color.status.warning.dark}", "$type": "color" },
+          "border": { "$value": "{color.status.warning.main}", "$type": "color" }
+        },
+        "error": {
+          "bg": { "$value": "{color.status.error.light}", "$type": "color" },
+          "text": { "$value": "{color.status.error.dark}", "$type": "color" },
+          "border": { "$value": "{color.status.error.main}", "$type": "color" }
+        },
+        "info": {
+          "bg": { "$value": "{color.status.info.light}", "$type": "color" },
+          "text": { "$value": "{color.status.info.dark}", "$type": "color" },
+          "border": { "$value": "{color.status.info.main}", "$type": "color" }
+        }
+      }
+    }
+  }
+}

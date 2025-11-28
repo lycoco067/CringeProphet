@@ -1,0 +1,119 @@
+{
+  "$schema": "https://design-tokens.org/schema",
+  "$description": "Badge/Tag/Pill component tokens - personality type labels, status indicators",
+  "component": {
+    "badge": {
+      "base": {
+        "fontFamily": { "$value": "{font.family.body}", "$type": "fontFamily" },
+        "fontWeight": { "$value": "{font.weight.medium}", "$type": "fontWeight" },
+        "letterSpacing": { "$value": "{font.letterSpacing.wide}", "$type": "letterSpacing" },
+        "borderRadius": { "$value": "{radius.full}", "$type": "borderRadius" },
+        "display": { "$value": "inline-flex", "$type": "display" },
+        "alignItems": { "$value": "center", "$type": "alignItems" },
+        "whiteSpace": { "$value": "nowrap", "$type": "whiteSpace" }
+      },
+      "sizes": {
+        "sm": {
+          "fontSize": { "$value": "{font.size.xs}", "$type": "fontSize" },
+          "padding": { "$value": "{spacing.0.5} {spacing.2}", "$type": "spacing" },
+          "height": { "$value": "1.25rem", "$type": "dimension" }
+        },
+        "md": {
+          "fontSize": { "$value": "{font.size.sm}", "$type": "fontSize" },
+          "padding": { "$value": "{spacing.1} {spacing.2.5}", "$type": "spacing" },
+          "height": { "$value": "1.5rem", "$type": "dimension" }
+        },
+        "lg": {
+          "fontSize": { "$value": "{font.size.base}", "$type": "fontSize" },
+          "padding": { "$value": "{spacing.1.5} {spacing.3}", "$type": "spacing" },
+          "height": { "$value": "1.75rem", "$type": "dimension" }
+        }
+      },
+      "variants": {
+        "solid": {
+          "default": {
+            "bg": { "$value": "{color.gray.100}", "$type": "color" },
+            "text": { "$value": "{color.gray.700}", "$type": "color" }
+          },
+          "primary": {
+            "bg": { "$value": "{color.primary.500}", "$type": "color" },
+            "text": { "$value": "{color.white}", "$type": "color" }
+          },
+          "secondary": {
+            "bg": { "$value": "{color.secondary.500}", "$type": "color" },
+            "text": { "$value": "{color.white}", "$type": "color" }
+          }
+        },
+        "subtle": {
+          "default": {
+            "bg": { "$value": "{color.gray.100}", "$type": "color" },
+            "text": { "$value": "{color.gray.600}", "$type": "color" }
+          },
+          "primary": {
+            "bg": { "$value": "{color.primary.100}", "$type": "color" },
+            "text": { "$value": "{color.primary.700}", "$type": "color" }
+          },
+          "secondary": {
+            "bg": { "$value": "{color.secondary.100}", "$type": "color" },
+            "text": { "$value": "{color.secondary.700}", "$type": "color" }
+          }
+        },
+        "outline": {
+          "default": {
+            "bg": { "$value": "transparent", "$type": "color" },
+            "text": { "$value": "{color.gray.600}", "$type": "color" },
+            "border": { "$value": "{color.gray.300}", "$type": "color" },
+            "borderWidth": { "$value": "1px", "$type": "dimension" }
+          },
+          "primary": {
+            "bg": { "$value": "transparent", "$type": "color" },
+            "text": { "$value": "{color.primary.600}", "$type": "color" },
+            "border": { "$value": "{color.primary.400}", "$type": "color" }
+          }
+        },
+        "personality": {
+          "$description": "16Personalities style type badges",
+          "analyst": {
+            "bg": { "$value": "{color.personality.analyst}", "$type": "color" },
+            "text": { "$value": "{color.white}", "$type": "color" }
+          },
+          "diplomat": {
+            "bg": { "$value": "{color.personality.diplomat}", "$type": "color" },
+            "text": { "$value": "{color.white}", "$type": "color" }
+          },
+          "sentinel": {
+            "bg": { "$value": "{color.personality.sentinel}", "$type": "color" },
+            "text": { "$value": "{color.white}", "$type": "color" }
+          },
+          "explorer": {
+            "bg": { "$value": "{color.personality.explorer}", "$type": "color" },
+            "text": { "$value": "{color.white}", "$type": "color" }
+          }
+        },
+        "status": {
+          "success": {
+            "bg": { "$value": "{color.status.success.light}", "$type": "color" },
+            "text": { "$value": "{color.status.success.dark}", "$type": "color" }
+          },
+          "warning": {
+            "bg": { "$value": "{color.status.warning.light}", "$type": "color" },
+            "text": { "$value": "{color.status.warning.dark}", "$type": "color" }
+          },
+          "error": {
+            "bg": { "$value": "{color.status.error.light}", "$type": "color" },
+            "text": { "$value": "{color.status.error.dark}", "$type": "color" }
+          },
+          "info": {
+            "bg": { "$value": "{color.status.info.light}", "$type": "color" },
+            "text": { "$value": "{color.status.info.dark}", "$type": "color" }
+          }
+        }
+      },
+      "dot": {
+        "$description": "Status dot indicator",
+        "size": { "$value": "0.5rem", "$type": "dimension" },
+        "marginRight": { "$value": "{spacing.1.5}", "$type": "spacing" }
+      }
+    }
+  }
+}

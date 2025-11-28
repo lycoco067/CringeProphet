@@ -1,0 +1,95 @@
+%>
+
+<%
+  image_url ||= ''
+  age ||= 13
+  year ||= Time.current.year - age
+  cringe_score ||= nil
+  grade ||= nil
+  predictions ||= []
+  html_class ||= ''
+
+  # 등급별 색상
+  grade_colors = {
+    'sss' => 'purple',
+    's' => 'red',
+    'a' => 'orange',
+    'b' => 'yellow',
+    'c' => 'gray'
+  }
+  grade_color = grade_colors[grade.to_s] || 'gray'
+
+  # 등급별 라벨
+  grade_labels = {
+    'sss' => '전설의 흑역사',
+    's' => '흑역사 장인',
+    'a' => '제법 민망함',
+    'b' => '평범한 흑역사',
+    'c' => '아직 멀었음'
+  }
+  grade_label = grade_labels[grade.to_s] || '흑역사 측정 중'
+
+  classes = ['result-card']
+  classes << html_class if html_class.present?
+%>
+
+<div class="<%= classes.join(' ') %>" data-controller="result-card" data-result-card-target="card">
+  <!-- Uploaded Photo -->
+  <% if image_url.present? %>
+    <div class="result-card-image-wrapper">
+      <%= render 'components/atoms/image',
+          src: image_url,
+          alt: '업로드한 사진',
+          size: 'full',
+          rounded: 'lg',
+          object_fit: 'cover',
+          html_class: 'result-card-image'
+      %>
+    </div>
+  <% end %>
+
+  <!-- Title -->
+  <div class="result-card-title">
+    <%= render 'components/atoms/typography',
+        variant: 'h3',
+        align: 'center',
+        text: "#{year}년, #{age}살의 당신은 분명...",
+        html_class: 'result-card-title-text'
+    %>
+  </div>
+
+  <!-- Prediction Items -->
+  <div class="result-card-items">
+    <% predictions.each_with_index do |prediction, index| %>
+      <%= render 'components/molecules/result_item',
+          emoji: prediction[:emoji],
+          category: prediction[:category],
+          prediction: prediction[:text],
+          index: index
+      %>
+    <% end %>
+  </div>
+
+  <% if cringe_score.present? %>
+    <!-- Score Section -->
+    <div class="result-card-score">
+      <div class="result-card-score-header">
+        <span class="result-card-score-label">흑역사 지수</span>
+        <span class="result-card-score-value grade-<%= grade_color %>"><%= cringe_score %></span>
+      </div>
+      <div class="result-card-grade">
+        <%= render 'components/atoms/badge',
+            text: "#{grade&.to_s&.upcase || 'C'} - #{grade_label}",
+            variant: grade_color,
+            size: 'lg'
+        %>
+      </div>
+    </div>
+  <% end %>
+
+  <!-- Watermark -->
+  <div class="result-card-watermark">
+    <span>🔮 흑역사예언자</span><br>
+    <span class="text-muted">@cringeprophet</span>
+  </div>
+</div>

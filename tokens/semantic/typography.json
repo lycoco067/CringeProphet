@@ -1,0 +1,124 @@
+{
+  "$schema": "https://design-tokens.org/schema",
+  "$description": "Semantic typography - text styles for different use cases",
+  "semantic": {
+    "typography": {
+      "display": {
+        "xl": {
+          "fontFamily": "{font.family.heading}",
+          "fontSize": "{font.size.6xl}",
+          "fontWeight": "{font.weight.bold}",
+          "lineHeight": "{font.lineHeight.tight}",
+          "letterSpacing": "{font.letterSpacing.tight}",
+          "$description": "Hero headlines"
+        },
+        "lg": {
+          "fontFamily": "{font.family.heading}",
+          "fontSize": "{font.size.5xl}",
+          "fontWeight": "{font.weight.bold}",
+          "lineHeight": "{font.lineHeight.tight}",
+          "letterSpacing": "{font.letterSpacing.tight}",
+          "$description": "Page titles"
+        }
+      },
+      "heading": {
+        "h1": {
+          "fontFamily": "{font.family.heading}",
+          "fontSize": "{font.size.4xl}",
+          "fontWeight": "{font.weight.bold}",
+          "lineHeight": "{font.lineHeight.tight}",
+          "$description": "Section headers"
+        },
+        "h2": {
+          "fontFamily": "{font.family.heading}",
+          "fontSize": "{font.size.3xl}",
+          "fontWeight": "{font.weight.semibold}",
+          "lineHeight": "{font.lineHeight.tight}",
+          "$description": "Subsection headers"
+        },
+        "h3": {
+          "fontFamily": "{font.family.heading}",
+          "fontSize": "{font.size.2xl}",
+          "fontWeight": "{font.weight.semibold}",
+          "lineHeight": "{font.lineHeight.snug}",
+          "$description": "Card titles"
+        },
+        "h4": {
+          "fontFamily": "{font.family.heading}",
+          "fontSize": "{font.size.xl}",
+          "fontWeight": "{font.weight.semibold}",
+          "lineHeight": "{font.lineHeight.snug}",
+          "$description": "Widget titles"
+        },
+        "h5": {
+          "fontFamily": "{font.family.heading}",
+          "fontSize": "{font.size.lg}",
+          "fontWeight": "{font.weight.medium}",
+          "lineHeight": "{font.lineHeight.normal}",
+          "$description": "Small section headers"
+        }
+      },
+      "body": {
+        "lg": {
+          "fontFamily": "{font.family.body}",
+          "fontSize": "{font.size.lg}",
+          "fontWeight": "{font.weight.normal}",
+          "lineHeight": "{font.lineHeight.relaxed}",
+          "$description": "Intro paragraphs"
+        },
+        "base": {
+          "fontFamily": "{font.family.body}",
+          "fontSize": "{font.size.base}",
+          "fontWeight": "{font.weight.normal}",
+          "lineHeight": "{font.lineHeight.normal}",
+          "$description": "Default body text"
+        },
+        "sm": {
+          "fontFamily": "{font.family.body}",
+          "fontSize": "{font.size.sm}",
+          "fontWeight": "{font.weight.normal}",
+          "lineHeight": "{font.lineHeight.normal}",
+          "$description": "Secondary text"
+        }
+      },
+      "label": {
+        "lg": {
+          "fontFamily": "{font.family.body}",
+          "fontSize": "{font.size.base}",
+          "fontWeight": "{font.weight.medium}",
+          "lineHeight": "{font.lineHeight.normal}",
+          "$description": "Form labels"
+        },
+        "base": {
+          "fontFamily": "{font.family.body}",
+          "fontSize": "{font.size.sm}",
+          "fontWeight": "{font.weight.medium}",
+          "lineHeight": "{font.lineHeight.normal}",
+          "$description": "Default labels"
+        },
+        "sm": {
+          "fontFamily": "{font.family.body}",
+          "fontSize": "{font.size.xs}",
+          "fontWeight": "{font.weight.medium}",
+          "lineHeight": "{font.lineHeight.normal}",
+          "letterSpacing": "{font.letterSpacing.wide}",
+          "$description": "Small labels, badges"
+        }
+      },
+      "caption": {
+        "fontFamily": "{font.family.body}",
+        "fontSize": "{font.size.xs}",
+        "fontWeight": "{font.weight.normal}",
+        "lineHeight": "{font.lineHeight.normal}",
+        "$description": "Captions, helper text"
+      },
+      "code": {
+        "fontFamily": "{font.family.mono}",
+        "fontSize": "{font.size.sm}",
+        "fontWeight": "{font.weight.normal}",
+        "lineHeight": "{font.lineHeight.normal}",
+        "$description": "Code snippets"
+      }
+    }
+  }
+}

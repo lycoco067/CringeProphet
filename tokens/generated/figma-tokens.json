@@ -1,0 +1,250 @@
+{
+  "$themes": [],
+  "$metadata": {
+    "tokenSetOrder": ["base", "semantic", "component"]
+  },
+  "base": {
+    "color": {
+      "white": {
+        "value": "#FFFFFF",
+        "type": "color"
+      },
+      "black": {
+        "value": "#1A1A2E",
+        "type": "color"
+      },
+      "gray": {
+        "50": { "value": "#FAFBFC", "type": "color" },
+        "100": { "value": "#F4F5F7", "type": "color" },
+        "200": { "value": "#E8EAED", "type": "color" },
+        "300": { "value": "#D1D5DB", "type": "color" },
+        "400": { "value": "#9CA3AF", "type": "color" },
+        "500": { "value": "#6B7280", "type": "color" },
+        "600": { "value": "#4B5563", "type": "color" },
+        "700": { "value": "#374151", "type": "color" },
+        "800": { "value": "#1F2937", "type": "color" },
+        "900": { "value": "#111827", "type": "color" }
+      },
+      "primary": {
+        "50": { "value": "#EEF2FF", "type": "color" },
+        "100": { "value": "#E0E7FF", "type": "color" },
+        "200": { "value": "#C7D2FE", "type": "color" },
+        "300": { "value": "#A5B4FC", "type": "color" },
+        "400": { "value": "#818CF8", "type": "color" },
+        "500": { "value": "#6366F1", "type": "color" },
+        "600": { "value": "#4F46E5", "type": "color" },
+        "700": { "value": "#4338CA", "type": "color" },
+        "800": { "value": "#3730A3", "type": "color" },
+        "900": { "value": "#312E81", "type": "color" }
+      },
+      "secondary": {
+        "50": { "value": "#F5F3FF", "type": "color" },
+        "100": { "value": "#EDE9FE", "type": "color" },
+        "200": { "value": "#DDD6FE", "type": "color" },
+        "300": { "value": "#C4B5FD", "type": "color" },
+        "400": { "value": "#A78BFA", "type": "color" },
+        "500": { "value": "#8B5CF6", "type": "color" },
+        "600": { "value": "#7C3AED", "type": "color" },
+        "700": { "value": "#6D28D9", "type": "color" },
+        "800": { "value": "#5B21B6", "type": "color" },
+        "900": { "value": "#4C1D95", "type": "color" }
+      },
+      "personality": {
+        "analyst": { "value": "#88619A", "type": "color", "description": "Purple - Analysts (INTJ, INTP, ENTJ, ENTP)" },
+        "diplomat": { "value": "#33A474", "type": "color", "description": "Green - Diplomats (INFJ, INFP, ENFJ, ENFP)" },
+        "sentinel": { "value": "#4298B4", "type": "color", "description": "Blue - Sentinels (ISTJ, ISFJ, ESTJ, ESFJ)" },
+        "explorer": { "value": "#E4AE3A", "type": "color", "description": "Yellow - Explorers (ISTP, ISFP, ESTP, ESFP)" }
+      },
+      "status": {
+        "success": {
+          "light": { "value": "#D1FAE5", "type": "color" },
+          "main": { "value": "#10B981", "type": "color" },
+          "dark": { "value": "#059669", "type": "color" }
+        },
+        "warning": {
+          "light": { "value": "#FEF3C7", "type": "color" },
+          "main": { "value": "#F59E0B", "type": "color" },
+          "dark": { "value": "#D97706", "type": "color" }
+        },
+        "error": {
+          "light": { "value": "#FEE2E2", "type": "color" },
+          "main": { "value": "#EF4444", "type": "color" },
+          "dark": { "value": "#DC2626", "type": "color" }
+        },
+        "info": {
+          "light": { "value": "#DBEAFE", "type": "color" },
+          "main": { "value": "#3B82F6", "type": "color" },
+          "dark": { "value": "#2563EB", "type": "color" }
+        }
+      }
+    },
+    "font": {
+      "family": {
+        "heading": { "value": "Inter", "type": "fontFamilies" },
+        "body": { "value": "Inter", "type": "fontFamilies" },
+        "mono": { "value": "JetBrains Mono", "type": "fontFamilies" }
+      },
+      "size": {
+        "xs": { "value": "12", "type": "fontSizes" },
+        "sm": { "value": "14", "type": "fontSizes" },
+        "base": { "value": "16", "type": "fontSizes" },
+        "lg": { "value": "18", "type": "fontSizes" },
+        "xl": { "value": "20", "type": "fontSizes" },
+        "2xl": { "value": "24", "type": "fontSizes" },
+        "3xl": { "value": "30", "type": "fontSizes" },
+        "4xl": { "value": "36", "type": "fontSizes" },
+        "5xl": { "value": "48", "type": "fontSizes" },
+        "6xl": { "value": "60", "type": "fontSizes" }
+      },
+      "weight": {
+        "normal": { "value": "400", "type": "fontWeights" },
+        "medium": { "value": "500", "type": "fontWeights" },
+        "semibold": { "value": "600", "type": "fontWeights" },
+        "bold": { "value": "700", "type": "fontWeights" }
+      },
+      "lineHeight": {
+        "none": { "value": "100%", "type": "lineHeights" },
+        "tight": { "value": "125%", "type": "lineHeights" },
+        "snug": { "value": "137.5%", "type": "lineHeights" },
+        "normal": { "value": "150%", "type": "lineHeights" },
+        "relaxed": { "value": "162.5%", "type": "lineHeights" },
+        "loose": { "value": "200%", "type": "lineHeights" }
+      }
+    },
+    "spacing": {
+      "0": { "value": "0", "type": "spacing" },
+      "1": { "value": "4", "type": "spacing" },
+      "2": { "value": "8", "type": "spacing" },
+      "3": { "value": "12", "type": "spacing" },
+      "4": { "value": "16", "type": "spacing" },
+      "5": { "value": "20", "type": "spacing" },
+      "6": { "value": "24", "type": "spacing" },
+      "8": { "value": "32", "type": "spacing" },
+      "10": { "value": "40", "type": "spacing" },
+      "12": { "value": "48", "type": "spacing" },
+      "16": { "value": "64", "type": "spacing" }
+    },
+    "radius": {
+      "none": { "value": "0", "type": "borderRadius" },
+      "sm": { "value": "4", "type": "borderRadius" },
+      "base": { "value": "8", "type": "borderRadius" },
+      "md": { "value": "12", "type": "borderRadius" },
+      "lg": { "value": "16", "type": "borderRadius" },
+      "xl": { "value": "24", "type": "borderRadius" },
+      "2xl": { "value": "32", "type": "borderRadius" },
+      "full": { "value": "9999", "type": "borderRadius" }
+    },
+    "shadow": {
+      "xs": {
+        "value": {
+          "x": "0",
+          "y": "1",
+          "blur": "2",
+          "spread": "0",
+          "color": "rgba(0, 0, 0, 0.05)",
+          "type": "dropShadow"
+        },
+        "type": "boxShadow"
+      },
+      "sm": {
+        "value": {
+          "x": "0",
+          "y": "1",
+          "blur": "3",
+          "spread": "0",
+          "color": "rgba(0, 0, 0, 0.1)",
+          "type": "dropShadow"
+        },
+        "type": "boxShadow"
+      },
+      "md": {
+        "value": {
+          "x": "0",
+          "y": "10",
+          "blur": "15",
+          "spread": "-3",
+          "color": "rgba(0, 0, 0, 0.1)",
+          "type": "dropShadow"
+        },
+        "type": "boxShadow"
+      },
+      "lg": {
+        "value": {
+          "x": "0",
+          "y": "20",
+          "blur": "25",
+          "spread": "-5",
+          "color": "rgba(0, 0, 0, 0.1)",
+          "type": "dropShadow"
+        },
+        "type": "boxShadow"
+      }
+    }
+  },
+  "semantic": {
+    "color": {
+      "bg": {
+        "primary": { "value": "{base.color.white}", "type": "color" },
+        "secondary": { "value": "{base.color.gray.50}", "type": "color" },
+        "surface": { "value": "{base.color.white}", "type": "color" },
+        "muted": { "value": "{base.color.gray.100}", "type": "color" },
+        "accent": { "value": "{base.color.primary.50}", "type": "color" }
+      },
+      "text": {
+        "primary": { "value": "{base.color.gray.900}", "type": "color" },
+        "secondary": { "value": "{base.color.gray.600}", "type": "color" },
+        "muted": { "value": "{base.color.gray.400}", "type": "color" },
+        "inverse": { "value": "{base.color.white}", "type": "color" },
+        "accent": { "value": "{base.color.primary.600}", "type": "color" }
+      },
+      "border": {
+        "default": { "value": "{base.color.gray.200}", "type": "color" },
+        "muted": { "value": "{base.color.gray.100}", "type": "color" },
+        "strong": { "value": "{base.color.gray.300}", "type": "color" },
+        "focus": { "value": "{base.color.primary.500}", "type": "color" }
+      },
+      "interactive": {
+        "default": { "value": "{base.color.primary.500}", "type": "color" },
+        "hover": { "value": "{base.color.primary.600}", "type": "color" },
+        "active": { "value": "{base.color.primary.700}", "type": "color" }
+      }
+    }
+  },
+  "component": {
+    "card": {
+      "bg": { "value": "{semantic.color.bg.surface}", "type": "color" },
+      "border": { "value": "{semantic.color.border.muted}", "type": "color" },
+      "radius": { "value": "{base.radius.lg}", "type": "borderRadius" },
+      "shadow": { "value": "{base.shadow.sm}", "type": "boxShadow" },
+      "padding": { "value": "{base.spacing.6}", "type": "spacing" }
+    },
+    "button": {
+      "radius": { "value": "{base.radius.base}", "type": "borderRadius" },
+      "primary": {
+        "bg": { "value": "{base.color.primary.500}", "type": "color" },
+        "text": { "value": "{base.color.white}", "type": "color" },
+        "hover": { "value": "{base.color.primary.600}", "type": "color" }
+      },
+      "secondary": {
+        "bg": { "value": "{base.color.secondary.500}", "type": "color" },
+        "text": { "value": "{base.color.white}", "type": "color" },
+        "hover": { "value": "{base.color.secondary.600}", "type": "color" }
+      }
+    },
+    "badge": {
+      "radius": { "value": "{base.radius.full}", "type": "borderRadius" },
+      "personality": {
+        "analyst": { "value": "{base.color.personality.analyst}", "type": "color" },
+        "diplomat": { "value": "{base.color.personality.diplomat}", "type": "color" },
+        "sentinel": { "value": "{base.color.personality.sentinel}", "type": "color" },
+        "explorer": { "value": "{base.color.personality.explorer}", "type": "color" }
+      }
+    },
+    "input": {
+      "bg": { "value": "{base.color.white}", "type": "color" },
+      "border": { "value": "{semantic.color.border.default}", "type": "color" },
+      "radius": { "value": "{base.radius.base}", "type": "borderRadius" },
+      "focus": { "value": "{base.color.primary.500}", "type": "color" }
+    }
+  }
+}

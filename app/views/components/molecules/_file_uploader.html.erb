@@ -1,0 +1,71 @@
+<%
+  name ||= 'file'
+  accept ||= 'image/*'
+  max_size_mb ||= 10
+  preview_url ||= nil
+  error_message ||= nil
+  data ||= {}
+  html_class ||= ''
+
+  classes = ['file-uploader']
+  classes << 'file-uploader-error' if error_message.present?
+  classes << 'file-uploader-uploaded' if preview_url.present?
+  classes << html_class if html_class.present?
+%>
+
+<%
+  data_attrs = data.map { |key, val| "data-#{key.to_s.dasherize}=\"#{val}\"" }.join(' ')
+%>
+<div class="<%= classes.join(' ') %>" <%= data_attrs.html_safe %>>
+  <% if preview_url.present? %>
+    <div class="file-uploader-preview">
+      <%= render 'components/atoms/image',
+          src: preview_url,
+          alt: '업로드된 사진',
+          size: 'full',
+          rounded: 'lg',
+          object_fit: 'cover'
+      %>
+      <button type="button" class="file-uploader-change" data-action="file-upload#clear">
+        <%= render 'components/atoms/icon', name: 'x', size: 'sm' %>
+        변경
+      </button>
+    </div>
+  <% else %>
+    <div class="file-uploader-dropzone" data-file-upload-target="dropzone">
+      <%= render 'components/atoms/icon', name: 'upload', size: 'xl', color: 'muted' %>
+
+      <%= render 'components/atoms/typography',
+          variant: 'body',
+          text: '사진을 여기에 드래그하거나'
+      %>
+
+      <label class="file-uploader-label">
+        <%= render 'components/atoms/button', variant: 'secondary', size: 'sm', type: 'button' do %>
+          파일 선택
+        <% end %>
+        <input
+          type="file"
+          name="<%= name %>"
+          accept="<%= accept %>"
+          class="file-uploader-input"
+          data-file-upload-target="input"
+          data-action="change->file-upload#handleChange"
+        >
+      </label>
+
+      <%= render 'components/atoms/typography',
+          variant: 'caption',
+          color: 'muted',
+          text: "JPG, PNG (최대 #{max_size_mb}MB)"
+      %>
+    </div>
+  <% end %>
+
+  <% if error_message.present? %>
+    <div class="file-uploader-error-message">
+      <%= render 'components/atoms/icon', name: 'alert-circle', size: 'sm' %>
+      <%= error_message %>
+    </div>
+  <% end %>
+</div>

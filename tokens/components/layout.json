@@ -1,0 +1,107 @@
+{
+  "$schema": "https://design-tokens.org/schema",
+  "$description": "Layout component tokens - containers, grids, spacing utilities",
+  "component": {
+    "container": {
+      "maxWidth": {
+        "sm": { "$value": "640px", "$type": "dimension" },
+        "md": { "$value": "768px", "$type": "dimension" },
+        "lg": { "$value": "1024px", "$type": "dimension" },
+        "xl": { "$value": "1200px", "$type": "dimension" },
+        "2xl": { "$value": "1400px", "$type": "dimension" }
+      },
+      "padding": {
+        "mobile": { "$value": "{spacing.4}", "$type": "spacing" },
+        "tablet": { "$value": "{spacing.6}", "$type": "spacing" },
+        "desktop": { "$value": "{spacing.8}", "$type": "spacing" }
+      },
+      "margin": { "$value": "0 auto", "$type": "spacing" }
+    },
+    "grid": {
+      "columns": { "$value": "12", "$type": "number" },
+      "gap": {
+        "sm": { "$value": "{spacing.4}", "$type": "spacing" },
+        "md": { "$value": "{spacing.6}", "$type": "spacing" },
+        "lg": { "$value": "{spacing.8}", "$type": "spacing" }
+      },
+      "rowGap": {
+        "sm": { "$value": "{spacing.4}", "$type": "spacing" },
+        "md": { "$value": "{spacing.6}", "$type": "spacing" },
+        "lg": { "$value": "{spacing.8}", "$type": "spacing" }
+      }
+    },
+    "stack": {
+      "$description": "Vertical stack with consistent spacing",
+      "gap": {
+        "xs": { "$value": "{spacing.2}", "$type": "spacing" },
+        "sm": { "$value": "{spacing.4}", "$type": "spacing" },
+        "md": { "$value": "{spacing.6}", "$type": "spacing" },
+        "lg": { "$value": "{spacing.8}", "$type": "spacing" },
+        "xl": { "$value": "{spacing.12}", "$type": "spacing" }
+      }
+    },
+    "inline": {
+      "$description": "Horizontal inline with consistent spacing",
+      "gap": {
+        "xs": { "$value": "{spacing.2}", "$type": "spacing" },
+        "sm": { "$value": "{spacing.3}", "$type": "spacing" },
+        "md": { "$value": "{spacing.4}", "$type": "spacing" },
+        "lg": { "$value": "{spacing.6}", "$type": "spacing" }
+      }
+    },
+    "section": {
+      "padding": {
+        "sm": { "$value": "{spacing.8} 0", "$type": "spacing" },
+        "md": { "$value": "{spacing.12} 0", "$type": "spacing" },
+        "lg": { "$value": "{spacing.16} 0", "$type": "spacing" },
+        "xl": { "$value": "{spacing.24} 0", "$type": "spacing" }
+      }
+    },
+    "divider": {
+      "horizontal": {
+        "height": { "$value": "1px", "$type": "dimension" },
+        "bg": { "$value": "{semantic.color.border.muted}", "$type": "color" },
+        "margin": { "$value": "{spacing.6} 0", "$type": "spacing" }
+      },
+      "vertical": {
+        "width": { "$value": "1px", "$type": "dimension" },
+        "bg": { "$value": "{semantic.color.border.muted}", "$type": "color" },
+        "margin": { "$value": "0 {spacing.4}", "$type": "spacing" }
+      }
+    },
+    "aspect": {
+      "square": { "$value": "1 / 1", "$type": "aspectRatio" },
+      "video": { "$value": "16 / 9", "$type": "aspectRatio" },
+      "portrait": { "$value": "3 / 4", "$type": "aspectRatio" },
+      "wide": { "$value": "21 / 9", "$type": "aspectRatio" }
+    },
+    "avatar": {
+      "sizes": {
+        "xs": { "$value": "1.5rem", "$type": "dimension" },
+        "sm": { "$value": "2rem", "$type": "dimension" },
+        "md": { "$value": "2.5rem", "$type": "dimension" },
+        "lg": { "$value": "3rem", "$type": "dimension" },
+        "xl": { "$value": "4rem", "$type": "dimension" },
+        "2xl": { "$value": "5rem", "$type": "dimension" }
+      },
+      "borderRadius": { "$value": "{radius.full}", "$type": "borderRadius" },
+      "border": {
+        "width": { "$value": "2px", "$type": "dimension" },
+        "color": { "$value": "{color.white}", "$type": "color" }
+      },
+      "placeholder": {
+        "bg": { "$value": "{color.gray.200}", "$type": "color" },
+        "text": { "$value": "{color.gray.500}", "$type": "color" }
+      }
+    },
+    "icon": {
+      "sizes": {
+        "xs": { "$value": "0.75rem", "$type": "dimension" },
+        "sm": { "$value": "1rem", "$type": "dimension" },
+        "md": { "$value": "1.25rem", "$type": "dimension" },
+        "lg": { "$value": "1.5rem", "$type": "dimension" },
+        "xl": { "$value": "2rem", "$type": "dimension" }
+      }
+    }
+  }
+}

@@ -1,0 +1,414 @@
+/**
+ * Design Token CSS Custom Properties
+ * 16Personalities-inspired Design System
+ *
+ * Generated from JSON tokens - Base → Semantic → Component structure
+ * Usage: var(--color-primary-500) or var(--spacing-4)
+ */
+
+:root {
+  /* ============================================
+     BASE TOKENS - Colors
+     ============================================ */
+
+  /* Neutrals */
+  --color-white: #FFFFFF;
+  --color-black: #1A1A2E;
+
+  /* Gray Scale */
+  --color-gray-50: #FAFBFC;
+  --color-gray-100: #F4F5F7;
+  --color-gray-200: #E8EAED;
+  --color-gray-300: #D1D5DB;
+  --color-gray-400: #9CA3AF;
+  --color-gray-500: #6B7280;
+  --color-gray-600: #4B5563;
+  --color-gray-700: #374151;
+  --color-gray-800: #1F2937;
+  --color-gray-900: #111827;
+
+  /* Primary - Indigo */
+  --color-primary-50: #EEF2FF;
+  --color-primary-100: #E0E7FF;
+  --color-primary-200: #C7D2FE;
+  --color-primary-300: #A5B4FC;
+  --color-primary-400: #818CF8;
+  --color-primary-500: #6366F1;
+  --color-primary-600: #4F46E5;
+  --color-primary-700: #4338CA;
+  --color-primary-800: #3730A3;
+  --color-primary-900: #312E81;
+
+  /* Secondary - Purple */
+  --color-secondary-50: #F5F3FF;
+  --color-secondary-100: #EDE9FE;
+  --color-secondary-200: #DDD6FE;
+  --color-secondary-300: #C4B5FD;
+  --color-secondary-400: #A78BFA;
+  --color-secondary-500: #8B5CF6;
+  --color-secondary-600: #7C3AED;
+  --color-secondary-700: #6D28D9;
+  --color-secondary-800: #5B21B6;
+  --color-secondary-900: #4C1D95;
+
+  /* Accent Colors */
+  --color-accent-teal-400: #2DD4BF;
+  --color-accent-teal-500: #14B8A6;
+  --color-accent-teal-600: #0D9488;
+  --color-accent-amber-400: #FBBF24;
+  --color-accent-amber-500: #F59E0B;
+  --color-accent-amber-600: #D97706;
+  --color-accent-rose-400: #FB7185;
+  --color-accent-rose-500: #F43F5E;
+  --color-accent-rose-600: #E11D48;
+  --color-accent-sky-400: #38BDF8;
+  --color-accent-sky-500: #0EA5E9;
+  --color-accent-sky-600: #0284C7;
+
+  /* 16Personalities Type Colors */
+  --color-personality-analyst: #88619A;
+  --color-personality-diplomat: #33A474;
+  --color-personality-sentinel: #4298B4;
+  --color-personality-explorer: #E4AE3A;
+
+  /* Status Colors */
+  --color-success-light: #D1FAE5;
+  --color-success-main: #10B981;
+  --color-success-dark: #059669;
+  --color-warning-light: #FEF3C7;
+  --color-warning-main: #F59E0B;
+  --color-warning-dark: #D97706;
+  --color-error-light: #FEE2E2;
+  --color-error-main: #EF4444;
+  --color-error-dark: #DC2626;
+  --color-info-light: #DBEAFE;
+  --color-info-main: #3B82F6;
+  --color-info-dark: #2563EB;
+
+  /* ============================================
+     BASE TOKENS - Typography
+     ============================================ */
+
+  /* Font Families */
+  --font-family-heading: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-family-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-family-mono: 'JetBrains Mono', 'Fira Code', 'SF Mono', Consolas, monospace;
+
+  /* Font Sizes */
+  --font-size-xs: 0.75rem;    /* 12px */
+  --font-size-sm: 0.875rem;   /* 14px */
+  --font-size-base: 1rem;     /* 16px */
+  --font-size-lg: 1.125rem;   /* 18px */
+  --font-size-xl: 1.25rem;    /* 20px */
+  --font-size-2xl: 1.5rem;    /* 24px */
+  --font-size-3xl: 1.875rem;  /* 30px */
+  --font-size-4xl: 2.25rem;   /* 36px */
+  --font-size-5xl: 3rem;      /* 48px */
+  --font-size-6xl: 3.75rem;   /* 60px */
+
+  /* Font Weights */
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+
+  /* Line Heights */
+  --line-height-none: 1;
+  --line-height-tight: 1.25;
+  --line-height-snug: 1.375;
+  --line-height-normal: 1.5;
+  --line-height-relaxed: 1.625;
+  --line-height-loose: 2;
+
+  /* Letter Spacing */
+  --letter-spacing-tighter: -0.05em;
+  --letter-spacing-tight: -0.025em;
+  --letter-spacing-normal: 0;
+  --letter-spacing-wide: 0.025em;
+  --letter-spacing-wider: 0.05em;
+  --letter-spacing-widest: 0.1em;
+
+  /* ============================================
+     BASE TOKENS - Spacing
+     ============================================ */
+
+  --spacing-0: 0;
+  --spacing-px: 1px;
+  --spacing-0-5: 0.125rem;   /* 2px */
+  --spacing-1: 0.25rem;      /* 4px */
+  --spacing-1-5: 0.375rem;   /* 6px */
+  --spacing-2: 0.5rem;       /* 8px */
+  --spacing-2-5: 0.625rem;   /* 10px */
+  --spacing-3: 0.75rem;      /* 12px */
+  --spacing-4: 1rem;         /* 16px */
+  --spacing-5: 1.25rem;      /* 20px */
+  --spacing-6: 1.5rem;       /* 24px */
+  --spacing-8: 2rem;         /* 32px */
+  --spacing-10: 2.5rem;      /* 40px */
+  --spacing-12: 3rem;        /* 48px */
+  --spacing-16: 4rem;        /* 64px */
+  --spacing-20: 5rem;        /* 80px */
+  --spacing-24: 6rem;        /* 96px */
+  --spacing-32: 8rem;        /* 128px */
+
+  /* ============================================
+     BASE TOKENS - Border Radius
+     ============================================ */
+
+  --radius-none: 0;
+  --radius-sm: 0.25rem;      /* 4px */
+  --radius-base: 0.5rem;     /* 8px */
+  --radius-md: 0.75rem;      /* 12px */
+  --radius-lg: 1rem;         /* 16px */
+  --radius-xl: 1.5rem;       /* 24px */
+  --radius-2xl: 2rem;        /* 32px */
+  --radius-full: 9999px;
+
+  /* ============================================
+     BASE TOKENS - Shadows
+     ============================================ */
+
+  --shadow-none: none;
+  --shadow-xs: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --shadow-sm: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px -1px rgba(0, 0, 0, 0.1);
+  --shadow-base: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1);
+  --shadow-md: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -4px rgba(0, 0, 0, 0.1);
+  --shadow-lg: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+  --shadow-xl: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+  --shadow-inner: inset 0 2px 4px 0 rgba(0, 0, 0, 0.05);
+  --shadow-focus: 0 0 0 3px rgba(99, 102, 241, 0.4);
+  --shadow-focus-error: 0 0 0 3px rgba(239, 68, 68, 0.4);
+
+  /* ============================================
+     BASE TOKENS - Breakpoints
+     ============================================ */
+
+  --breakpoint-xs: 320px;
+  --breakpoint-sm: 640px;
+  --breakpoint-md: 768px;
+  --breakpoint-lg: 1024px;
+  --breakpoint-xl: 1280px;
+  --breakpoint-2xl: 1536px;
+
+  --container-sm: 640px;
+  --container-md: 768px;
+  --container-lg: 1024px;
+  --container-xl: 1200px;
+
+  /* ============================================
+     SEMANTIC TOKENS - Colors
+     ============================================ */
+
+  /* Backgrounds */
+  --color-bg-primary: var(--color-white);
+  --color-bg-secondary: var(--color-gray-50);
+  --color-bg-surface: var(--color-white);
+  --color-bg-elevated: var(--color-white);
+  --color-bg-muted: var(--color-gray-100);
+  --color-bg-accent: var(--color-primary-50);
+  --color-bg-inverse: var(--color-gray-900);
+
+  /* Text */
+  --color-text-primary: var(--color-gray-900);
+  --color-text-secondary: var(--color-gray-600);
+  --color-text-tertiary: var(--color-gray-500);
+  --color-text-muted: var(--color-gray-400);
+  --color-text-inverse: var(--color-white);
+  --color-text-accent: var(--color-primary-600);
+  --color-text-on-accent: var(--color-white);
+
+  /* Borders */
+  --color-border-default: var(--color-gray-200);
+  --color-border-muted: var(--color-gray-100);
+  --color-border-strong: var(--color-gray-300);
+  --color-border-focus: var(--color-primary-500);
+  --color-border-error: var(--color-error-main);
+
+  /* Interactive */
+  --color-accent-default: var(--color-primary-500);
+  --color-accent-hover: var(--color-primary-600);
+  --color-accent-active: var(--color-primary-700);
+  --color-accent-muted: var(--color-primary-100);
+
+  /* ============================================
+     SEMANTIC TOKENS - Effects
+     ============================================ */
+
+  /* Shadows */
+  --shadow-card: var(--shadow-sm);
+  --shadow-card-hover: var(--shadow-md);
+  --shadow-dropdown: var(--shadow-lg);
+  --shadow-modal: var(--shadow-xl);
+  --shadow-button: var(--shadow-xs);
+  --shadow-input: var(--shadow-inner);
+  --shadow-focus-ring: var(--shadow-focus);
+
+  /* Border Radius */
+  --radius-button: var(--radius-base);
+  --radius-input: var(--radius-base);
+  --radius-card: var(--radius-lg);
+  --radius-badge: var(--radius-full);
+  --radius-avatar: var(--radius-full);
+  --radius-modal: var(--radius-xl);
+
+  /* Transitions */
+  --transition-fast: 150ms ease-out;
+  --transition-base: 200ms ease-out;
+  --transition-slow: 300ms ease-out;
+  --transition-slower: 500ms ease-in-out;
+
+  /* Opacity */
+  --opacity-disabled: 0.5;
+  --opacity-hover: 0.8;
+  --opacity-overlay: 0.6;
+
+  /* ============================================
+     COMPONENT TOKENS - Card
+     ============================================ */
+
+  --card-bg: var(--color-bg-surface);
+  --card-border: var(--color-border-muted);
+  --card-border-width: 1px;
+  --card-radius: var(--radius-card);
+  --card-shadow: var(--shadow-card);
+  --card-padding: var(--spacing-6);
+  --card-padding-sm: var(--spacing-4);
+  --card-padding-lg: var(--spacing-8);
+
+  /* ============================================
+     COMPONENT TOKENS - Button
+     ============================================ */
+
+  --btn-font-family: var(--font-family-body);
+  --btn-font-weight: var(--font-weight-medium);
+  --btn-radius: var(--radius-button);
+  --btn-transition: var(--transition-fast);
+
+  /* Button Primary */
+  --btn-primary-bg: var(--color-primary-500);
+  --btn-primary-text: var(--color-white);
+  --btn-primary-bg-hover: var(--color-primary-600);
+  --btn-primary-bg-active: var(--color-primary-700);
+
+  /* Button Secondary */
+  --btn-secondary-bg: var(--color-secondary-500);
+  --btn-secondary-text: var(--color-white);
+  --btn-secondary-bg-hover: var(--color-secondary-600);
+
+  /* Button Outline */
+  --btn-outline-bg: transparent;
+  --btn-outline-text: var(--color-primary-600);
+  --btn-outline-border: var(--color-primary-500);
+  --btn-outline-bg-hover: var(--color-primary-50);
+
+  /* Button Ghost */
+  --btn-ghost-bg: transparent;
+  --btn-ghost-text: var(--color-gray-700);
+  --btn-ghost-bg-hover: var(--color-gray-100);
+
+  /* Button Sizes */
+  --btn-height-xs: 1.75rem;
+  --btn-height-sm: 2rem;
+  --btn-height-md: 2.5rem;
+  --btn-height-lg: 3rem;
+  --btn-height-xl: 3.5rem;
+
+  /* ============================================
+     COMPONENT TOKENS - Badge
+     ============================================ */
+
+  --badge-font-weight: var(--font-weight-medium);
+  --badge-letter-spacing: var(--letter-spacing-wide);
+  --badge-radius: var(--radius-badge);
+
+  /* Badge Sizes */
+  --badge-height-sm: 1.25rem;
+  --badge-height-md: 1.5rem;
+  --badge-height-lg: 1.75rem;
+
+  /* ============================================
+     COMPONENT TOKENS - Input
+     ============================================ */
+
+  --input-bg: var(--color-white);
+  --input-text: var(--color-text-primary);
+  --input-border: var(--color-border-default);
+  --input-border-width: 1px;
+  --input-radius: var(--radius-input);
+  --input-shadow: var(--shadow-input);
+  --input-placeholder: var(--color-text-muted);
+  --input-border-focus: var(--color-primary-500);
+  --input-border-error: var(--color-error-main);
+
+  /* Input Sizes */
+  --input-height-sm: 2rem;
+  --input-height-md: 2.5rem;
+  --input-height-lg: 3rem;
+
+  /* ============================================
+     COMPONENT TOKENS - Header
+     ============================================ */
+
+  --header-bg: var(--color-white);
+  --header-height: 4rem;
+  --header-shadow: var(--shadow-sm);
+  --header-z-index: 50;
+
+  /* ============================================
+     COMPONENT TOKENS - Layout
+     ============================================ */
+
+  --container-padding-mobile: var(--spacing-4);
+  --container-padding-tablet: var(--spacing-6);
+  --container-padding-desktop: var(--spacing-8);
+
+  --grid-columns: 12;
+  --grid-gap-sm: var(--spacing-4);
+  --grid-gap-md: var(--spacing-6);
+  --grid-gap-lg: var(--spacing-8);
+
+  --section-padding-sm: var(--spacing-8);
+  --section-padding-md: var(--spacing-12);
+  --section-padding-lg: var(--spacing-16);
+
+  /* ============================================
+     COMPONENT TOKENS - Avatar
+     ============================================ */
+
+  --avatar-size-xs: 1.5rem;
+  --avatar-size-sm: 2rem;
+  --avatar-size-md: 2.5rem;
+  --avatar-size-lg: 3rem;
+  --avatar-size-xl: 4rem;
+  --avatar-size-2xl: 5rem;
+  --avatar-radius: var(--radius-avatar);
+}
+
+/* ============================================
+   Dark Mode (optional)
+   ============================================ */
+
+[data-theme="dark"] {
+  --color-bg-primary: var(--color-gray-900);
+  --color-bg-secondary: var(--color-gray-800);
+  --color-bg-surface: var(--color-gray-800);
+  --color-bg-elevated: var(--color-gray-700);
+  --color-bg-muted: var(--color-gray-700);
+
+  --color-text-primary: var(--color-white);
+  --color-text-secondary: var(--color-gray-300);
+  --color-text-tertiary: var(--color-gray-400);
+  --color-text-muted: var(--color-gray-500);
+
+  --color-border-default: var(--color-gray-700);
+  --color-border-muted: var(--color-gray-800);
+  --color-border-strong: var(--color-gray-600);
+
+  --card-bg: var(--color-gray-800);
+  --card-border: var(--color-gray-700);
+
+  --input-bg: var(--color-gray-800);
+  --input-border: var(--color-gray-600);
+
+  --header-bg: var(--color-gray-900);
+}

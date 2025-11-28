@@ -1,0 +1,29 @@
+<%
+  variant ||= 'body'
+  color ||= 'default'
+  align ||= 'left'
+  gradient ||= false
+  text ||= nil
+  html_class ||= ''
+
+  tag_map = {
+    'h1' => 'h1',
+    'h2' => 'h2',
+    'h3' => 'h3',
+    'body' => 'p',
+    'caption' => 'span',
+    'label' => 'label'
+  }
+
+  classes = ["text-#{variant}"]
+  classes << "text-#{align}" unless align == 'left'
+  classes << 'text-muted' if color == 'muted'
+  classes << 'text-primary' if color == 'primary'
+  classes << 'text-secondary' if color == 'secondary'
+  classes << 'text-gradient' if gradient
+  classes << html_class if html_class.present?
+
+  tag_name = tag_map[variant] || 'p'
+%>
+
+<%= content_tag tag_name, text || '', class: classes.join(' ') %>

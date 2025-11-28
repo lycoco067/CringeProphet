@@ -1,0 +1,8 @@
+<% content_for :title, "흑역사 예언자 - AI가 예언하는 당신의 흑역사" %>
+
+<main class="landing-page">
+  <%= render 'components/organisms/hero_section',
+      total_count: Prediction.completed.count,
+      start_path: new_prediction_path
+  %>
+</main>

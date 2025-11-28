@@ -1,0 +1,148 @@
+{
+  "$schema": "https://design-tokens.org/schema",
+  "$description": "Typography tokens - clean, readable style inspired by 16Personalities",
+  "font": {
+    "family": {
+      "heading": {
+        "$value": "'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif",
+        "$type": "fontFamily",
+        "$description": "Clean sans-serif for headings"
+      },
+      "body": {
+        "$value": "'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif",
+        "$type": "fontFamily",
+        "$description": "Readable sans-serif for body text"
+      },
+      "mono": {
+        "$value": "'JetBrains Mono', 'Fira Code', 'SF Mono', Consolas, monospace",
+        "$type": "fontFamily",
+        "$description": "Monospace for code"
+      }
+    },
+    "size": {
+      "xs": {
+        "$value": "0.75rem",
+        "$type": "fontSize",
+        "$description": "12px - Small labels, captions"
+      },
+      "sm": {
+        "$value": "0.875rem",
+        "$type": "fontSize",
+        "$description": "14px - Secondary text, metadata"
+      },
+      "base": {
+        "$value": "1rem",
+        "$type": "fontSize",
+        "$description": "16px - Body text"
+      },
+      "lg": {
+        "$value": "1.125rem",
+        "$type": "fontSize",
+        "$description": "18px - Large body, intro text"
+      },
+      "xl": {
+        "$value": "1.25rem",
+        "$type": "fontSize",
+        "$description": "20px - H5, card titles"
+      },
+      "2xl": {
+        "$value": "1.5rem",
+        "$type": "fontSize",
+        "$description": "24px - H4"
+      },
+      "3xl": {
+        "$value": "1.875rem",
+        "$type": "fontSize",
+        "$description": "30px - H3"
+      },
+      "4xl": {
+        "$value": "2.25rem",
+        "$type": "fontSize",
+        "$description": "36px - H2"
+      },
+      "5xl": {
+        "$value": "3rem",
+        "$type": "fontSize",
+        "$description": "48px - H1"
+      },
+      "6xl": {
+        "$value": "3.75rem",
+        "$type": "fontSize",
+        "$description": "60px - Display"
+      }
+    },
+    "weight": {
+      "normal": {
+        "$value": "400",
+        "$type": "fontWeight"
+      },
+      "medium": {
+        "$value": "500",
+        "$type": "fontWeight"
+      },
+      "semibold": {
+        "$value": "600",
+        "$type": "fontWeight"
+      },
+      "bold": {
+        "$value": "700",
+        "$type": "fontWeight"
+      }
+    },
+    "lineHeight": {
+      "none": {
+        "$value": "1",
+        "$type": "lineHeight"
+      },
+      "tight": {
+        "$value": "1.25",
+        "$type": "lineHeight",
+        "$description": "Headings"
+      },
+      "snug": {
+        "$value": "1.375",
+        "$type": "lineHeight"
+      },
+      "normal": {
+        "$value": "1.5",
+        "$type": "lineHeight",
+        "$description": "Body text"
+      },
+      "relaxed": {
+        "$value": "1.625",
+        "$type": "lineHeight",
+        "$description": "Long-form content"
+      },
+      "loose": {
+        "$value": "2",
+        "$type": "lineHeight"
+      }
+    },
+    "letterSpacing": {
+      "tighter": {
+        "$value": "-0.05em",
+        "$type": "letterSpacing"
+      },
+      "tight": {
+        "$value": "-0.025em",
+        "$type": "letterSpacing"
+      },
+      "normal": {
+        "$value": "0",
+        "$type": "letterSpacing"
+      },
+      "wide": {
+        "$value": "0.025em",
+        "$type": "letterSpacing"
+      },
+      "wider": {
+        "$value": "0.05em",
+        "$type": "letterSpacing"
+      },
+      "widest": {
+        "$value": "0.1em",
+        "$type": "letterSpacing"
+      }
+    }
+  }
+}

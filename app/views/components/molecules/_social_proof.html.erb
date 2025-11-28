@@ -1,0 +1,25 @@
+<%
+  count ||= 0
+  animated ||= false
+  html_class ||= ''
+
+  # 숫자 포맷팅 (1000단위 콤마)
+  formatted_count = number_with_delimiter(count)
+
+  classes = ['social-proof']
+  classes << 'social-proof-animated' if animated
+  classes << html_class if html_class.present?
+
+  animated_attrs = animated ? "data-controller=\"counter\" data-counter-target-value=\"#{count}\"" : ''
+  count_attrs = animated ? 'data-counter-target="number"' : ''
+%>
+
+<div class="<%= classes.join(' ') %>" <%= animated_attrs.html_safe %>>
+  <i data-lucide="sparkles" class="icon-md text-primary"></i>
+
+  <span class="social-proof-text">
+    <span class="social-proof-count" <%= count_attrs.html_safe %>>
+      <%= animated ? '0' : formatted_count %>
+    </span>명이 예언 받았어요
+  </span>
+</div>

@@ -1,0 +1,100 @@
+{
+  "$schema": "https://design-tokens.org/schema",
+  "$description": "Header/Navbar component tokens - navigation, branding, actions",
+  "component": {
+    "header": {
+      "base": {
+        "bg": { "$value": "{color.white}", "$type": "color" },
+        "borderBottom": { "$value": "1px solid {semantic.color.border.muted}", "$type": "border" },
+        "shadow": { "$value": "{shadow.sm}", "$type": "boxShadow" },
+        "position": { "$value": "sticky", "$type": "position" },
+        "top": { "$value": "0", "$type": "dimension" },
+        "zIndex": { "$value": "50", "$type": "zIndex" }
+      },
+      "container": {
+        "maxWidth": { "$value": "{container.xl}", "$type": "dimension" },
+        "padding": { "$value": "0 {spacing.4}", "$type": "spacing" },
+        "height": { "$value": "4rem", "$type": "dimension" },
+        "display": { "$value": "flex", "$type": "display" },
+        "alignItems": { "$value": "center", "$type": "alignItems" },
+        "justifyContent": { "$value": "space-between", "$type": "justifyContent" }
+      },
+      "logo": {
+        "height": { "$value": "2rem", "$type": "dimension" },
+        "marginRight": { "$value": "{spacing.8}", "$type": "spacing" }
+      },
+      "nav": {
+        "gap": { "$value": "{spacing.1}", "$type": "spacing" },
+        "display": { "$value": "flex", "$type": "display" },
+        "alignItems": { "$value": "center", "$type": "alignItems" }
+      },
+      "navItem": {
+        "padding": { "$value": "{spacing.2} {spacing.4}", "$type": "spacing" },
+        "fontSize": { "$value": "{font.size.sm}", "$type": "fontSize" },
+        "fontWeight": { "$value": "{font.weight.medium}", "$type": "fontWeight" },
+        "color": { "$value": "{color.gray.600}", "$type": "color" },
+        "borderRadius": { "$value": "{radius.base}", "$type": "borderRadius" },
+        "transition": { "$value": "{semantic.transition.fast}", "$type": "transition" },
+        "hover": {
+          "color": { "$value": "{color.gray.900}", "$type": "color" },
+          "bg": { "$value": "{color.gray.100}", "$type": "color" }
+        },
+        "active": {
+          "color": { "$value": "{color.primary.600}", "$type": "color" },
+          "fontWeight": { "$value": "{font.weight.semibold}", "$type": "fontWeight" }
+        }
+      },
+      "actions": {
+        "gap": { "$value": "{spacing.3}", "$type": "spacing" },
+        "display": { "$value": "flex", "$type": "display" },
+        "alignItems": { "$value": "center", "$type": "alignItems" }
+      },
+      "mobileMenu": {
+        "display": { "$value": "none", "$type": "display" },
+        "breakpoint": { "$value": "{breakpoint.md}", "$type": "dimension" }
+      },
+      "variants": {
+        "transparent": {
+          "bg": { "$value": "transparent", "$type": "color" },
+          "borderBottom": { "$value": "none", "$type": "border" },
+          "shadow": { "$value": "none", "$type": "boxShadow" },
+          "navItemColor": { "$value": "{color.white}", "$type": "color" }
+        },
+        "minimal": {
+          "shadow": { "$value": "none", "$type": "boxShadow" }
+        }
+      }
+    },
+    "footer": {
+      "base": {
+        "bg": { "$value": "{color.gray.900}", "$type": "color" },
+        "text": { "$value": "{color.gray.400}", "$type": "color" },
+        "padding": { "$value": "{spacing.12} 0", "$type": "spacing" }
+      },
+      "container": {
+        "maxWidth": { "$value": "{container.xl}", "$type": "dimension" },
+        "padding": { "$value": "0 {spacing.4}", "$type": "spacing" }
+      },
+      "heading": {
+        "color": { "$value": "{color.white}", "$type": "color" },
+        "fontSize": { "$value": "{font.size.sm}", "$type": "fontSize" },
+        "fontWeight": { "$value": "{font.weight.semibold}", "$type": "fontWeight" },
+        "marginBottom": { "$value": "{spacing.4}", "$type": "spacing" },
+        "textTransform": { "$value": "uppercase", "$type": "textTransform" },
+        "letterSpacing": { "$value": "{font.letterSpacing.wider}", "$type": "letterSpacing" }
+      },
+      "link": {
+        "color": { "$value": "{color.gray.400}", "$type": "color" },
+        "fontSize": { "$value": "{font.size.sm}", "$type": "fontSize" },
+        "hover": {
+          "color": { "$value": "{color.white}", "$type": "color" }
+        }
+      },
+      "bottom": {
+        "borderTop": { "$value": "1px solid {color.gray.800}", "$type": "border" },
+        "padding": { "$value": "{spacing.6} 0", "$type": "spacing" },
+        "marginTop": { "$value": "{spacing.8}", "$type": "spacing" }
+      }
+    }
+  }
+}

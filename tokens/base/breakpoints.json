@@ -1,0 +1,54 @@
+{
+  "$schema": "https://design-tokens.org/schema",
+  "$description": "Responsive breakpoints for mobile-first design",
+  "breakpoint": {
+    "xs": {
+      "$value": "320px",
+      "$type": "dimension",
+      "$description": "Small mobile"
+    },
+    "sm": {
+      "$value": "640px",
+      "$type": "dimension",
+      "$description": "Large mobile / small tablet"
+    },
+    "md": {
+      "$value": "768px",
+      "$type": "dimension",
+      "$description": "Tablet"
+    },
+    "lg": {
+      "$value": "1024px",
+      "$type": "dimension",
+      "$description": "Small desktop / large tablet"
+    },
+    "xl": {
+      "$value": "1280px",
+      "$type": "dimension",
+      "$description": "Desktop"
+    },
+    "2xl": {
+      "$value": "1536px",
+      "$type": "dimension",
+      "$description": "Large desktop"
+    }
+  },
+  "container": {
+    "sm": {
+      "$value": "640px",
+      "$type": "dimension"
+    },
+    "md": {
+      "$value": "768px",
+      "$type": "dimension"
+    },
+    "lg": {
+      "$value": "1024px",
+      "$type": "dimension"
+    },
+    "xl": {
+      "$value": "1200px",
+      "$type": "dimension"
+    }
+  }
+}

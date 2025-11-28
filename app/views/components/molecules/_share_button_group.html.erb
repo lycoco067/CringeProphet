@@ -1,0 +1,36 @@
+<%
+  share_url ||= request.original_url rescue ''
+  data ||= {}
+  html_class ||= ''
+
+  classes = ['share-button-group']
+  classes << html_class if html_class.present?
+
+  data_attrs = data.map { |key, val| "data-#{key.to_s.dasherize}=\"#{val}\"" }.join(' ')
+%>
+
+<div class="<%= classes.join(' ') %>" <%= data_attrs.html_safe %> data-share-url="<%= share_url %>">
+  <div class="share-button-group-row">
+    <%= render 'components/atoms/button', variant: 'social', size: 'md', social_type: 'save', data: { action: 'share#saveImage' } do %>
+      <%= render 'components/atoms/icon', name: 'download', size: 'sm' %>
+      저장
+    <% end %>
+
+    <%= render 'components/atoms/button', variant: 'social', size: 'md', social_type: 'kakao', data: { action: 'share#shareKakao' } do %>
+      <%= render 'components/atoms/icon', name: 'message-circle', size: 'sm' %>
+      카톡
+    <% end %>
+
+    <%= render 'components/atoms/button', variant: 'social', size: 'md', social_type: 'instagram', data: { action: 'share#shareInstagram' } do %>
+      <%= render 'components/atoms/icon', name: 'camera', size: 'sm' %>
+      인스타
+    <% end %>
+  </div>
+
+  <div class="share-button-group-full">
+    <%= render 'components/atoms/button', variant: 'ghost', size: 'md', full_width: true, data: { action: 'share#copyLink' } do %>
+      <%= render 'components/atoms/icon', name: 'link', size: 'sm' %>
+      링크 복사
+    <% end %>
+  </div>
+</div>

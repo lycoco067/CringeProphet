@@ -1,0 +1,123 @@
+<% content_for :title, "사진 업로드 - 흑역사 예언자" %>
+
+<main class="prediction-form-page" data-controller="prediction-form">
+  <!-- Header with back button -->
+  <header class="page-header">
+    <%= link_to root_path, class: 'page-back-btn' do %>
+      <i data-lucide="arrow-left" class="w-5 h-5"></i>
+      <span>뒤로</span>
+    <% end %>
+  </header>
+
+  <!-- Step Indicator -->
+  <%= render 'components/molecules/step_indicator',
+      current: 1,
+      total: 3,
+      labels: ['사진 선택', '나이 선택', '나라 선택']
+  %>
+
+  <%= form_with model: @prediction, url: predictions_path, method: :post,
+      data: { 'prediction-form-target': 'form', turbo: false },
+      html: { class: 'prediction-form-content', multipart: true } do |f| %>
+
+    <!-- Step 1: Photo Upload -->
+    <div class="prediction-form-step" data-prediction-form-target="step" data-step="1">
+      <%= render 'components/molecules/file_uploader',
+          name: 'prediction[image]',
+          accept: 'image/jpeg,image/png,image/webp',
+          max_size_mb: 10,
+          data: {
+            controller: 'file-upload',
+            action: 'file-upload:selected->prediction-form#onFileSelected'
+          }
+      %>
+
+      <div class="prediction-form-actions">
+        <%= render 'components/atoms/button',
+            variant: 'primary',
+            size: 'lg',
+            full_width: true,
+            disabled: true,
+            type: 'button',
+            text: '다음',
+            icon: 'arrow-right',
+            data: { action: 'click->prediction-form#nextStep', 'prediction-form-target': 'nextBtn1' }
+        %>
+      </div>
+    </div>
+
+    <!-- Step 2: Age Selection -->
+    <div class="prediction-form-step hidden" data-prediction-form-target="step" data-step="2">
+      <div class="preview-container" data-prediction-form-target="previewContainer">
+        <!-- Preview image will be inserted here -->
+      </div>
+
+      <%= render 'components/molecules/age_selector',
+          value: 13,
+          min_age: 5,
+          max_age: 30,
+          name: 'prediction[age]',
+          data: { controller: 'age-selector' }
+      %>
+
+      <div class="prediction-form-actions">
+        <button type="button" class="btn btn-ghost" data-action="click->prediction-form#prevStep">
+          <i data-lucide="arrow-left" class="w-5 h-5"></i>
+          이전
+        </button>
+        <%= render 'components/atoms/button',
+            variant: 'primary',
+            size: 'lg',
+            type: 'button',
+            text: '다음',
+            icon: 'arrow-right',
+            data: { action: 'click->prediction-form#nextStep' }
+        %>
+      </div>
+    </div>
+
+    <!-- Step 3: Country Selection -->
+    <div class="prediction-form-step hidden" data-prediction-form-target="step" data-step="3">
+      <div class="country-selector" data-controller="country-selector">
+        <%= render 'components/atoms/typography',
+            variant: 'h3',
+            align: 'center',
+            text: '어디서 자랐어?'
+        %>
+
+        <div class="country-grid">
+          <% Prediction::COUNTRIES.each do |code, info| %>
+            <label class="country-option" data-country-selector-target="option">
+              <%= f.radio_button :country, code,
+                  class: 'country-radio sr-only',
+                  data: { action: 'change->country-selector#select' },
+                  checked: code == 'kr'
+              %>
+              <div class="country-card">
+                <span class="country-flag"><%= info[:flag] %></span>
+                <span class="country-name"><%= info[:name] %></span>
+              </div>
+            </label>
+          <% end %>
+        </div>
+      </div>
+
+      <div class="prediction-form-actions">
+        <button type="button" class="btn btn-ghost" data-action="click->prediction-form#prevStep">
+          <i data-lucide="arrow-left" class="w-5 h-5"></i>
+          이전
+        </button>
+        <%= render 'components/atoms/button',
+            variant: 'primary',
+            size: 'lg',
+            type: 'submit',
+            text: '예언 받기',
+            icon: 'sparkles',
+            icon_position: 'left',
+            data: { 'prediction-form-target': 'submitBtn' }
+        %>
+      </div>
+    </div>
+
+  <% end %>
+</main>

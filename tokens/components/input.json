@@ -1,0 +1,137 @@
+{
+  "$schema": "https://design-tokens.org/schema",
+  "$description": "Input/Form component tokens - text inputs, selects, checkboxes, radio buttons",
+  "component": {
+    "input": {
+      "base": {
+        "fontFamily": { "$value": "{font.family.body}", "$type": "fontFamily" },
+        "fontSize": { "$value": "{font.size.base}", "$type": "fontSize" },
+        "lineHeight": { "$value": "{font.lineHeight.normal}", "$type": "lineHeight" },
+        "bg": { "$value": "{color.white}", "$type": "color" },
+        "text": { "$value": "{color.gray.900}", "$type": "color" },
+        "border": { "$value": "{semantic.color.border.default}", "$type": "color" },
+        "borderWidth": { "$value": "1px", "$type": "dimension" },
+        "borderRadius": { "$value": "{radius.base}", "$type": "borderRadius" },
+        "shadow": { "$value": "{shadow.inner}", "$type": "boxShadow" },
+        "transition": { "$value": "{semantic.transition.fast}", "$type": "transition" }
+      },
+      "sizes": {
+        "sm": {
+          "fontSize": { "$value": "{font.size.sm}", "$type": "fontSize" },
+          "padding": { "$value": "{spacing.2} {spacing.3}", "$type": "spacing" },
+          "height": { "$value": "2rem", "$type": "dimension" }
+        },
+        "md": {
+          "fontSize": { "$value": "{font.size.base}", "$type": "fontSize" },
+          "padding": { "$value": "{spacing.2.5} {spacing.4}", "$type": "spacing" },
+          "height": { "$value": "2.5rem", "$type": "dimension" }
+        },
+        "lg": {
+          "fontSize": { "$value": "{font.size.lg}", "$type": "fontSize" },
+          "padding": { "$value": "{spacing.3} {spacing.4}", "$type": "spacing" },
+          "height": { "$value": "3rem", "$type": "dimension" }
+        }
+      },
+      "states": {
+        "placeholder": {
+          "color": { "$value": "{color.gray.400}", "$type": "color" }
+        },
+        "hover": {
+          "border": { "$value": "{color.gray.400}", "$type": "color" }
+        },
+        "focus": {
+          "border": { "$value": "{color.primary.500}", "$type": "color" },
+          "ring": { "$value": "{shadow.focus}", "$type": "boxShadow" },
+          "outline": { "$value": "none", "$type": "outline" }
+        },
+        "disabled": {
+          "bg": { "$value": "{color.gray.100}", "$type": "color" },
+          "text": { "$value": "{color.gray.400}", "$type": "color" },
+          "cursor": { "$value": "not-allowed", "$type": "cursor" }
+        },
+        "error": {
+          "border": { "$value": "{color.status.error.main}", "$type": "color" },
+          "ring": { "$value": "{shadow.focus-error}", "$type": "boxShadow" }
+        },
+        "success": {
+          "border": { "$value": "{color.status.success.main}", "$type": "color" }
+        }
+      },
+      "label": {
+        "fontSize": { "$value": "{font.size.sm}", "$type": "fontSize" },
+        "fontWeight": { "$value": "{font.weight.medium}", "$type": "fontWeight" },
+        "color": { "$value": "{color.gray.700}", "$type": "color" },
+        "marginBottom": { "$value": "{spacing.1.5}", "$type": "spacing" }
+      },
+      "helperText": {
+        "fontSize": { "$value": "{font.size.sm}", "$type": "fontSize" },
+        "color": { "$value": "{color.gray.500}", "$type": "color" },
+        "marginTop": { "$value": "{spacing.1.5}", "$type": "spacing" }
+      },
+      "errorText": {
+        "fontSize": { "$value": "{font.size.sm}", "$type": "fontSize" },
+        "color": { "$value": "{color.status.error.main}", "$type": "color" },
+        "marginTop": { "$value": "{spacing.1.5}", "$type": "spacing" }
+      }
+    },
+    "select": {
+      "base": {
+        "$extends": "component.input.base",
+        "appearance": { "$value": "none", "$type": "appearance" },
+        "paddingRight": { "$value": "{spacing.10}", "$type": "spacing" },
+        "cursor": { "$value": "pointer", "$type": "cursor" }
+      },
+      "icon": {
+        "size": { "$value": "1rem", "$type": "dimension" },
+        "color": { "$value": "{color.gray.500}", "$type": "color" },
+        "right": { "$value": "{spacing.3}", "$type": "spacing" }
+      }
+    },
+    "checkbox": {
+      "base": {
+        "size": { "$value": "1.25rem", "$type": "dimension" },
+        "borderRadius": { "$value": "{radius.sm}", "$type": "borderRadius" },
+        "border": { "$value": "{semantic.color.border.default}", "$type": "color" },
+        "borderWidth": { "$value": "2px", "$type": "dimension" },
+        "bg": { "$value": "{color.white}", "$type": "color" },
+        "transition": { "$value": "{semantic.transition.fast}", "$type": "transition" }
+      },
+      "checked": {
+        "bg": { "$value": "{color.primary.500}", "$type": "color" },
+        "border": { "$value": "{color.primary.500}", "$type": "color" },
+        "icon": { "$value": "{color.white}", "$type": "color" }
+      },
+      "label": {
+        "marginLeft": { "$value": "{spacing.2}", "$type": "spacing" },
+        "fontSize": { "$value": "{font.size.base}", "$type": "fontSize" },
+        "color": { "$value": "{color.gray.700}", "$type": "color" }
+      }
+    },
+    "radio": {
+      "base": {
+        "size": { "$value": "1.25rem", "$type": "dimension" },
+        "borderRadius": { "$value": "{radius.full}", "$type": "borderRadius" },
+        "border": { "$value": "{semantic.color.border.default}", "$type": "color" },
+        "borderWidth": { "$value": "2px", "$type": "dimension" },
+        "bg": { "$value": "{color.white}", "$type": "color" }
+      },
+      "checked": {
+        "border": { "$value": "{color.primary.500}", "$type": "color" },
+        "dot": {
+          "size": { "$value": "0.5rem", "$type": "dimension" },
+          "bg": { "$value": "{color.primary.500}", "$type": "color" }
+        }
+      }
+    },
+    "textarea": {
+      "base": {
+        "$extends": "component.input.base",
+        "minHeight": { "$value": "6rem", "$type": "dimension" },
+        "resize": { "$value": "vertical", "$type": "resize" }
+      }
+    },
+    "formGroup": {
+      "marginBottom": { "$value": "{spacing.6}", "$type": "spacing" }
+    }
+  }
+}

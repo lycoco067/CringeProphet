@@ -1,0 +1,52 @@
+%>
+
+<%
+  result ||= nil
+  image_url ||= result&.dig(:image_url) || ''
+  age ||= result&.dig(:age) || 13
+  year ||= result&.dig(:year) || (Time.current.year - age)
+  predictions ||= result&.dig(:predictions) || []
+  cringe_score ||= nil
+  grade ||= nil
+  share_url ||= request.original_url rescue ''
+  retry_path ||= '/'
+  html_class ||= ''
+
+  classes = ['share-section', 'page-container']
+  classes << html_class if html_class.present?
+%>
+
+<div class="<%= classes.join(' ') %>" data-controller="share">
+  <!-- Result Card Preview -->
+  <div class="share-section-card fade-in-up">
+    <%= render 'components/organisms/result_card',
+        image_url: image_url,
+        age: age,
+        year: year,
+        predictions: predictions,
+        cringe_score: cringe_score,
+        grade: grade
+    %>
+  </div>
+
+  <!-- Share Buttons -->
+  <div class="share-section-buttons fade-in-up delay-2">
+    <%= render 'components/molecules/share_button_group',
+        share_url: share_url,
+        data: { controller: 'share' }
+    %>
+  </div>
+
+  <!-- Divider -->
+  <div class="share-section-divider fade-in-up delay-3">
+    <hr class="divider">
+  </div>
+
+  <!-- Retry Prompt -->
+  <div class="share-section-retry fade-in-up delay-4">
+    <%= render 'components/organisms/retry_prompt',
+        retry_path: retry_path,
+        share_url: share_url
+    %>
+  </div>
+</div>

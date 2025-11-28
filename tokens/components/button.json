@@ -1,0 +1,129 @@
+{
+  "$schema": "https://design-tokens.org/schema",
+  "$description": "Button component tokens - primary, secondary, ghost, outline variants",
+  "component": {
+    "button": {
+      "base": {
+        "fontFamily": { "$value": "{font.family.body}", "$type": "fontFamily" },
+        "fontWeight": { "$value": "{font.weight.medium}", "$type": "fontWeight" },
+        "lineHeight": { "$value": "{font.lineHeight.normal}", "$type": "lineHeight" },
+        "radius": { "$value": "{radius.base}", "$type": "borderRadius" },
+        "transition": { "$value": "{semantic.transition.fast}", "$type": "transition" },
+        "cursor": { "$value": "pointer", "$type": "cursor" }
+      },
+      "sizes": {
+        "xs": {
+          "fontSize": { "$value": "{font.size.xs}", "$type": "fontSize" },
+          "padding": { "$value": "{spacing.1.5} {spacing.2.5}", "$type": "spacing" },
+          "height": { "$value": "1.75rem", "$type": "dimension" },
+          "minWidth": { "$value": "4rem", "$type": "dimension" }
+        },
+        "sm": {
+          "fontSize": { "$value": "{font.size.sm}", "$type": "fontSize" },
+          "padding": { "$value": "{spacing.2} {spacing.3}", "$type": "spacing" },
+          "height": { "$value": "2rem", "$type": "dimension" },
+          "minWidth": { "$value": "5rem", "$type": "dimension" }
+        },
+        "md": {
+          "fontSize": { "$value": "{font.size.base}", "$type": "fontSize" },
+          "padding": { "$value": "{spacing.2.5} {spacing.4}", "$type": "spacing" },
+          "height": { "$value": "2.5rem", "$type": "dimension" },
+          "minWidth": { "$value": "6rem", "$type": "dimension" }
+        },
+        "lg": {
+          "fontSize": { "$value": "{font.size.lg}", "$type": "fontSize" },
+          "padding": { "$value": "{spacing.3} {spacing.6}", "$type": "spacing" },
+          "height": { "$value": "3rem", "$type": "dimension" },
+          "minWidth": { "$value": "8rem", "$type": "dimension" }
+        },
+        "xl": {
+          "fontSize": { "$value": "{font.size.xl}", "$type": "fontSize" },
+          "padding": { "$value": "{spacing.4} {spacing.8}", "$type": "spacing" },
+          "height": { "$value": "3.5rem", "$type": "dimension" },
+          "minWidth": { "$value": "10rem", "$type": "dimension" }
+        }
+      },
+      "variants": {
+        "primary": {
+          "default": {
+            "bg": { "$value": "{color.primary.500}", "$type": "color" },
+            "text": { "$value": "{color.white}", "$type": "color" },
+            "border": { "$value": "transparent", "$type": "color" },
+            "shadow": { "$value": "{shadow.xs}", "$type": "boxShadow" }
+          },
+          "hover": {
+            "bg": { "$value": "{color.primary.600}", "$type": "color" },
+            "shadow": { "$value": "{shadow.sm}", "$type": "boxShadow" }
+          },
+          "active": {
+            "bg": { "$value": "{color.primary.700}", "$type": "color" },
+            "shadow": { "$value": "none", "$type": "boxShadow" }
+          },
+          "focus": {
+            "ring": { "$value": "{shadow.focus}", "$type": "boxShadow" }
+          }
+        },
+        "secondary": {
+          "default": {
+            "bg": { "$value": "{color.secondary.500}", "$type": "color" },
+            "text": { "$value": "{color.white}", "$type": "color" },
+            "border": { "$value": "transparent", "$type": "color" }
+          },
+          "hover": {
+            "bg": { "$value": "{color.secondary.600}", "$type": "color" }
+          },
+          "active": {
+            "bg": { "$value": "{color.secondary.700}", "$type": "color" }
+          }
+        },
+        "outline": {
+          "default": {
+            "bg": { "$value": "transparent", "$type": "color" },
+            "text": { "$value": "{color.primary.600}", "$type": "color" },
+            "border": { "$value": "{color.primary.500}", "$type": "color" },
+            "borderWidth": { "$value": "1.5px", "$type": "dimension" }
+          },
+          "hover": {
+            "bg": { "$value": "{color.primary.50}", "$type": "color" },
+            "text": { "$value": "{color.primary.700}", "$type": "color" }
+          },
+          "active": {
+            "bg": { "$value": "{color.primary.100}", "$type": "color" }
+          }
+        },
+        "ghost": {
+          "default": {
+            "bg": { "$value": "transparent", "$type": "color" },
+            "text": { "$value": "{color.gray.700}", "$type": "color" },
+            "border": { "$value": "transparent", "$type": "color" }
+          },
+          "hover": {
+            "bg": { "$value": "{color.gray.100}", "$type": "color" }
+          },
+          "active": {
+            "bg": { "$value": "{color.gray.200}", "$type": "color" }
+          }
+        },
+        "link": {
+          "default": {
+            "bg": { "$value": "transparent", "$type": "color" },
+            "text": { "$value": "{color.primary.600}", "$type": "color" },
+            "textDecoration": { "$value": "none", "$type": "textDecoration" }
+          },
+          "hover": {
+            "textDecoration": { "$value": "underline", "$type": "textDecoration" }
+          }
+        }
+      },
+      "states": {
+        "disabled": {
+          "opacity": { "$value": "{semantic.opacity.disabled}", "$type": "opacity" },
+          "cursor": { "$value": "not-allowed", "$type": "cursor" }
+        },
+        "loading": {
+          "opacity": { "$value": "0.7", "$type": "opacity" }
+        }
+      }
+    }
+  }
+}

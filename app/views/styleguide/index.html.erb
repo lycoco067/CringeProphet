@@ -1,0 +1,706 @@
+<div class="styleguide">
+  <!-- Table of Contents -->
+  <nav class="styleguide-toc">
+    <h1 class="styleguide-title">🔮 Component Styleguide</h1>
+    <ul class="styleguide-toc-list">
+      <li class="styleguide-toc-section">Foundation</li>
+      <li><a href="#colors">Colors</a></li>
+
+      <li class="styleguide-toc-section">Atoms</li>
+      <li><a href="#button">Button</a></li>
+      <li><a href="#typography">Typography</a></li>
+      <li><a href="#icon">Icon</a></li>
+      <li><a href="#spinner">Spinner</a></li>
+      <li><a href="#badge">Badge</a></li>
+      <li><a href="#progress-bar">ProgressBar</a></li>
+      <li><a href="#slider">Slider</a></li>
+      <li><a href="#image">Image</a></li>
+
+      <li class="styleguide-toc-section">Molecules</li>
+      <li><a href="#file-uploader">FileUploader</a></li>
+      <li><a href="#age-selector">AgeSelector</a></li>
+      <li><a href="#social-proof">SocialProof</a></li>
+      <li><a href="#loading-message">LoadingMessage</a></li>
+      <li><a href="#result-item">ResultItem</a></li>
+      <li><a href="#share-button-group">ShareButtonGroup</a></li>
+      <li><a href="#step-indicator">StepIndicator</a></li>
+
+      <li class="styleguide-toc-section">Organisms</li>
+      <li><a href="#hero-section">HeroSection</a></li>
+      <li><a href="#upload-form">UploadForm</a></li>
+      <li><a href="#loading-screen">LoadingScreen</a></li>
+      <li><a href="#result-card">ResultCard</a></li>
+      <li><a href="#share-section">ShareSection</a></li>
+      <li><a href="#retry-prompt">RetryPrompt</a></li>
+    </ul>
+  </nav>
+
+  <main class="styleguide-content">
+    <!-- ========================================
+         FOUNDATION
+         ======================================== -->
+    <h2 class="styleguide-category">🎨 Foundation</h2>
+
+    <!-- Colors -->
+    <section id="colors" class="styleguide-section">
+      <h3 class="styleguide-section-title">Colors</h3>
+      <p class="styleguide-description">16personalities 색상 팔레트 기반의 디자인 시스템 컬러</p>
+
+      <div class="styleguide-subsection">
+        <h4>Primary (Purple - 신비로운 예언)</h4>
+        <div class="styleguide-color-row">
+          <div class="styleguide-color-swatch" style="background: var(--color-primary-50, #f8f5fa)"><span>50</span></div>
+          <div class="styleguide-color-swatch" style="background: var(--color-primary-100, #f0eaf4)"><span>100</span></div>
+          <div class="styleguide-color-swatch" style="background: var(--color-primary-200, #e2d6ea)"><span>200</span></div>
+          <div class="styleguide-color-swatch" style="background: var(--color-primary-300, #ccb8d9)"><span>300</span></div>
+          <div class="styleguide-color-swatch" style="background: var(--color-primary-400, #b092c4)"><span>400</span></div>
+          <div class="styleguide-color-swatch" style="background: var(--color-primary-500, #88619a); color: white"><span>500</span></div>
+          <div class="styleguide-color-swatch" style="background: var(--color-primary-600, #785590); color: white"><span>600</span></div>
+          <div class="styleguide-color-swatch" style="background: var(--color-primary-700, #634578); color: white"><span>700</span></div>
+          <div class="styleguide-color-swatch" style="background: var(--color-primary-800, #533b64); color: white"><span>800</span></div>
+          <div class="styleguide-color-swatch" style="background: var(--color-primary-900, #463254); color: white"><span>900</span></div>
+        </div>
+      </div>
+
+      <div class="styleguide-subsection">
+        <h4>Secondary (Teal - 안정, 신뢰)</h4>
+        <div class="styleguide-color-row">
+          <div class="styleguide-color-swatch" style="background: var(--color-secondary-50, #f0f9fb)"><span>50</span></div>
+          <div class="styleguide-color-swatch" style="background: var(--color-secondary-100, #d9f0f6)"><span>100</span></div>
+          <div class="styleguide-color-swatch" style="background: var(--color-secondary-200, #b7e2ed)"><span>200</span></div>
+          <div class="styleguide-color-swatch" style="background: var(--color-secondary-300, #85cce0)"><span>300</span></div>
+          <div class="styleguide-color-swatch" style="background: var(--color-secondary-400, #4298b4); color: white"><span>400</span></div>
+          <div class="styleguide-color-swatch" style="background: var(--color-secondary-500, #3a889f); color: white"><span>500</span></div>
+          <div class="styleguide-color-swatch" style="background: var(--color-secondary-600, #346e86); color: white"><span>600</span></div>
+          <div class="styleguide-color-swatch" style="background: var(--color-secondary-700, #305b6e); color: white"><span>700</span></div>
+          <div class="styleguide-color-swatch" style="background: var(--color-secondary-800, #2d4c5c); color: white"><span>800</span></div>
+          <div class="styleguide-color-swatch" style="background: var(--color-secondary-900, #29414e); color: white"><span>900</span></div>
+        </div>
+      </div>
+
+      <div class="styleguide-subsection">
+        <h4>Accent (Gold - 에너지, 하이라이트)</h4>
+        <div class="styleguide-color-row">
+          <div class="styleguide-color-swatch" style="background: var(--color-accent-50, #fefaec)"><span>50</span></div>
+          <div class="styleguide-color-swatch" style="background: var(--color-accent-100, #fcf2ca)"><span>100</span></div>
+          <div class="styleguide-color-swatch" style="background: var(--color-accent-200, #f9e391)"><span>200</span></div>
+          <div class="styleguide-color-swatch" style="background: var(--color-accent-300, #f5ce57)"><span>300</span></div>
+          <div class="styleguide-color-swatch" style="background: var(--color-accent-400, #d8a537)"><span>400</span></div>
+          <div class="styleguide-color-swatch" style="background: var(--color-accent-500, #c48f1e); color: white"><span>500</span></div>
+          <div class="styleguide-color-swatch" style="background: var(--color-accent-600, #a66f18); color: white"><span>600</span></div>
+          <div class="styleguide-color-swatch" style="background: var(--color-accent-700, #875318); color: white"><span>700</span></div>
+          <div class="styleguide-color-swatch" style="background: var(--color-accent-800, #71421a); color: white"><span>800</span></div>
+          <div class="styleguide-color-swatch" style="background: var(--color-accent-900, #61381a); color: white"><span>900</span></div>
+        </div>
+      </div>
+
+      <div class="styleguide-subsection">
+        <h4>Success (Green - 성장, 긍정)</h4>
+        <div class="styleguide-color-row">
+          <div class="styleguide-color-swatch" style="background: var(--color-success-50, #ecfdf5)"><span>50</span></div>
+          <div class="styleguide-color-swatch" style="background: var(--color-success-100, #d1fae5)"><span>100</span></div>
+          <div class="styleguide-color-swatch" style="background: var(--color-success-200, #a7f3d0)"><span>200</span></div>
+          <div class="styleguide-color-swatch" style="background: var(--color-success-300, #6ee7b7)"><span>300</span></div>
+          <div class="styleguide-color-swatch" style="background: var(--color-success-400, #33a474); color: white"><span>400</span></div>
+          <div class="styleguide-color-swatch" style="background: var(--color-success-500, #2d9268); color: white"><span>500</span></div>
+          <div class="styleguide-color-swatch" style="background: var(--color-success-600, #257a57); color: white"><span>600</span></div>
+          <div class="styleguide-color-swatch" style="background: var(--color-success-700, #216348); color: white"><span>700</span></div>
+          <div class="styleguide-color-swatch" style="background: var(--color-success-800, #1f503c); color: white"><span>800</span></div>
+          <div class="styleguide-color-swatch" style="background: var(--color-success-900, #1c4233); color: white"><span>900</span></div>
+        </div>
+      </div>
+
+      <div class="styleguide-subsection">
+        <h4>Neutral (Purple-tinted Dark)</h4>
+        <div class="styleguide-color-row">
+          <div class="styleguide-color-swatch" style="background: var(--color-gray-50, #faf9fb)"><span>50</span></div>
+          <div class="styleguide-color-swatch" style="background: var(--color-gray-100, #f3f1f6)"><span>100</span></div>
+          <div class="styleguide-color-swatch" style="background: var(--color-gray-200, #e8e5ed)"><span>200</span></div>
+          <div class="styleguide-color-swatch" style="background: var(--color-gray-300, #d4d0dc)"><span>300</span></div>
+          <div class="styleguide-color-swatch" style="background: var(--color-gray-400, #a9a3b5)"><span>400</span></div>
+          <div class="styleguide-color-swatch" style="background: var(--color-gray-500, #7e778e); color: white"><span>500</span></div>
+          <div class="styleguide-color-swatch" style="background: var(--color-gray-600, #5e5870); color: white"><span>600</span></div>
+          <div class="styleguide-color-swatch" style="background: var(--color-gray-700, #443f53); color: white"><span>700</span></div>
+          <div class="styleguide-color-swatch" style="background: var(--color-gray-800, #2a2636); color: white"><span>800</span></div>
+          <div class="styleguide-color-swatch" style="background: var(--color-gray-900, #16131f); color: white"><span>900</span></div>
+        </div>
+      </div>
+
+      <div class="styleguide-subsection">
+        <h4>Surface Colors</h4>
+        <div class="styleguide-color-row">
+          <div class="styleguide-color-swatch styleguide-color-large" style="background: var(--color-bg, #0d0b14); color: white"><span>Background<br>#0d0b14</span></div>
+          <div class="styleguide-color-swatch styleguide-color-large" style="background: var(--color-surface, #16131f); color: white"><span>Surface<br>#16131f</span></div>
+          <div class="styleguide-color-swatch styleguide-color-large" style="background: var(--color-surface-light, #1f1b2a); color: white"><span>Surface Light<br>#1f1b2a</span></div>
+          <div class="styleguide-color-swatch styleguide-color-large" style="background: var(--color-surface-lighter, #2a2536); color: white"><span>Surface Lighter<br>#2a2536</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================
+         ATOMS
+         ======================================== -->
+    <h2 class="styleguide-category">🧱 Atoms</h2>
+
+    <!-- Button -->
+    <section id="button" class="styleguide-section">
+      <h3 class="styleguide-section-title">Button</h3>
+      <p class="styleguide-description">모든 클릭 액션에 사용되는 기본 버튼 컴포넌트</p>
+
+      <div class="styleguide-subsection">
+        <h4>Variants</h4>
+        <div class="styleguide-row">
+          <%= render 'components/atoms/button', variant: 'primary', size: 'md', text: 'Primary' %>
+          <%= render 'components/atoms/button', variant: 'secondary', size: 'md', text: 'Secondary' %>
+          <%= render 'components/atoms/button', variant: 'ghost', size: 'md', text: 'Ghost' %>
+        </div>
+      </div>
+
+      <div class="styleguide-subsection">
+        <h4>Social Buttons</h4>
+        <div class="styleguide-row">
+          <%= render 'components/atoms/button', variant: 'kakao', size: 'md', text: '카카오톡' %>
+          <%= render 'components/atoms/button', variant: 'instagram', size: 'md', text: '인스타그램' %>
+          <%= render 'components/atoms/button', variant: 'twitter', size: 'md', text: '트위터' %>
+        </div>
+      </div>
+
+      <div class="styleguide-subsection">
+        <h4>Sizes</h4>
+        <div class="styleguide-row">
+          <%= render 'components/atoms/button', variant: 'primary', size: 'sm', text: 'Small' %>
+          <%= render 'components/atoms/button', variant: 'primary', size: 'md', text: 'Medium' %>
+          <%= render 'components/atoms/button', variant: 'primary', size: 'lg', text: 'Large' %>
+        </div>
+      </div>
+
+      <div class="styleguide-subsection">
+        <h4>States</h4>
+        <div class="styleguide-row">
+          <%= render 'components/atoms/button', variant: 'primary', size: 'md', text: 'Normal' %>
+          <%= render 'components/atoms/button', variant: 'primary', size: 'md', disabled: true, text: 'Disabled' %>
+          <%= render 'components/atoms/button', variant: 'primary', size: 'md', loading: true, text: 'Loading' %>
+        </div>
+      </div>
+
+      <div class="styleguide-subsection">
+        <h4>Full Width</h4>
+        <%= render 'components/atoms/button', variant: 'primary', size: 'lg', full_width: true, text: 'Full Width Button' %>
+      </div>
+    </section>
+
+    <!-- Typography -->
+    <section id="typography" class="styleguide-section">
+      <h3 class="styleguide-section-title">Typography</h3>
+      <p class="styleguide-description">텍스트 렌더링을 위한 기본 컴포넌트 (CSS 클래스 직접 표시)</p>
+
+      <div class="styleguide-subsection">
+        <h4>Variants</h4>
+        <div class="styleguide-stack">
+          <h1 class="text-h1">H1 - 페이지 타이틀 (36px Bold)</h1>
+          <h2 class="text-h2">H2 - 섹션 타이틀 (24px SemiBold)</h2>
+          <h3 class="text-h3">H3 - 카드 타이틀 (20px SemiBold)</h3>
+          <p class="text-body">Body - 본문 텍스트 (16px Normal)</p>
+          <span class="text-caption">Caption - 부가 정보 (14px Muted)</span>
+          <label class="text-label">Label - 입력 레이블 (14px Medium)</label>
+        </div>
+      </div>
+
+      <div class="styleguide-subsection">
+        <h4>Colors</h4>
+        <div class="styleguide-stack">
+          <p class="text-body">Default Color</p>
+          <p class="text-body text-muted">Muted Color</p>
+          <p class="text-body text-primary">Primary Color</p>
+          <p class="text-body text-secondary">Secondary Color</p>
+        </div>
+      </div>
+
+      <div class="styleguide-subsection">
+        <h4>Gradient Text</h4>
+        <h1 class="text-h1 text-gradient">Gradient Title</h1>
+      </div>
+    </section>
+
+    <!-- Icon -->
+    <section id="icon" class="styleguide-section">
+      <h3 class="styleguide-section-title">Icon</h3>
+      <p class="styleguide-description">앱 전체에서 사용되는 아이콘 시스템 (Lucide Icons)</p>
+
+      <div class="styleguide-subsection">
+        <h4>Available Icons</h4>
+        <div class="styleguide-icon-grid">
+          <% %w[upload image share download arrow-right arrow-left sparkles refresh-cw x check message-circle camera link users alert-circle].each do |icon| %>
+            <div class="styleguide-icon-item">
+              <%= render 'components/atoms/icon', name: icon, size: 'lg' %>
+              <span><%= icon %></span>
+            </div>
+          <% end %>
+        </div>
+      </div>
+
+      <div class="styleguide-subsection">
+        <h4>Sizes</h4>
+        <div class="styleguide-row">
+          <div class="styleguide-icon-item">
+            <%= render 'components/atoms/icon', name: 'sparkles', size: 'sm' %>
+            <span>sm (16px)</span>
+          </div>
+          <div class="styleguide-icon-item">
+            <%= render 'components/atoms/icon', name: 'sparkles', size: 'md' %>
+            <span>md (20px)</span>
+          </div>
+          <div class="styleguide-icon-item">
+            <%= render 'components/atoms/icon', name: 'sparkles', size: 'lg' %>
+            <span>lg (24px)</span>
+          </div>
+          <div class="styleguide-icon-item">
+            <%= render 'components/atoms/icon', name: 'sparkles', size: 'xl' %>
+            <span>xl (32px)</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Spinner -->
+    <section id="spinner" class="styleguide-section">
+      <h3 class="styleguide-section-title">Spinner</h3>
+      <p class="styleguide-description">로딩 상태를 나타내는 애니메이션</p>
+
+      <div class="styleguide-subsection">
+        <h4>Sizes</h4>
+        <div class="styleguide-row">
+          <%= render 'components/atoms/spinner', size: 'sm' %>
+          <%= render 'components/atoms/spinner', size: 'md' %>
+          <%= render 'components/atoms/spinner', size: 'lg' %>
+        </div>
+      </div>
+    </section>
+
+    <!-- Badge -->
+    <section id="badge" class="styleguide-section">
+      <h3 class="styleguide-section-title">Badge</h3>
+      <p class="styleguide-description">카테고리나 상태를 표시하는 레이블</p>
+
+      <div class="styleguide-subsection">
+        <h4>Variants</h4>
+        <div class="styleguide-row">
+          <%= render 'components/atoms/badge', text: 'Default', variant: 'default' %>
+          <%= render 'components/atoms/badge', text: 'Primary', variant: 'primary' %>
+          <%= render 'components/atoms/badge', text: 'Secondary', variant: 'secondary' %>
+          <%= render 'components/atoms/badge', text: 'Muted', variant: 'muted' %>
+        </div>
+      </div>
+    </section>
+
+    <!-- ProgressBar -->
+    <section id="progress-bar" class="styleguide-section">
+      <h3 class="styleguide-section-title">ProgressBar</h3>
+      <p class="styleguide-description">진행 상태를 시각적으로 표시</p>
+
+      <div class="styleguide-subsection">
+        <h4>States</h4>
+        <div class="styleguide-stack" style="width: 300px;">
+          <%= render 'components/atoms/progress_bar', progress: 25 %>
+          <%= render 'components/atoms/progress_bar', progress: 50 %>
+          <%= render 'components/atoms/progress_bar', progress: 75 %>
+          <%= render 'components/atoms/progress_bar', progress: 100 %>
+        </div>
+      </div>
+
+      <div class="styleguide-subsection">
+        <h4>Animated</h4>
+        <div style="width: 300px;">
+          <%= render 'components/atoms/progress_bar', progress: 60, animated: true %>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slider -->
+    <section id="slider" class="styleguide-section">
+      <h3 class="styleguide-section-title">Slider</h3>
+      <p class="styleguide-description">범위 선택을 위한 슬라이더 컴포넌트</p>
+
+      <div class="styleguide-subsection">
+        <h4>Example</h4>
+        <div style="width: 300px;">
+          <%= render 'components/atoms/slider', min: 1990, max: 2015, value: 2000, name: 'birth_year' %>
+        </div>
+      </div>
+    </section>
+
+    <!-- Image -->
+    <section id="image" class="styleguide-section">
+      <h3 class="styleguide-section-title">Image</h3>
+      <p class="styleguide-description">이미지 표시를 위한 컴포넌트</p>
+
+      <div class="styleguide-subsection">
+        <h4>Shapes</h4>
+        <div class="styleguide-row">
+          <%= render 'components/atoms/image', src: 'https://picsum.photos/100', alt: 'Sample', shape: 'rounded', size: 'md' %>
+          <%= render 'components/atoms/image', src: 'https://picsum.photos/100', alt: 'Sample', shape: 'circle', size: 'md' %>
+          <%= render 'components/atoms/image', src: 'https://picsum.photos/100', alt: 'Sample', shape: 'square', size: 'md' %>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================
+         MOLECULES
+         ======================================== -->
+    <h2 class="styleguide-category">🧬 Molecules</h2>
+
+    <!-- FileUploader -->
+    <section id="file-uploader" class="styleguide-section">
+      <h3 class="styleguide-section-title">FileUploader</h3>
+      <p class="styleguide-description">사진 업로드를 위한 드래그 앤 드롭 영역</p>
+      <div class="styleguide-demo-box">
+        <p class="styleguide-note">⚠️ FileUploader는 Typography 컴포넌트 문제로 여기서 직접 렌더링할 수 없습니다.</p>
+      </div>
+    </section>
+
+    <!-- AgeSelector -->
+    <section id="age-selector" class="styleguide-section">
+      <h3 class="styleguide-section-title">AgeSelector</h3>
+      <p class="styleguide-description">출생년도 선택을 위한 슬라이더</p>
+      <div class="styleguide-demo-box">
+        <p class="styleguide-note">⚠️ AgeSelector는 Typography 컴포넌트 문제로 여기서 직접 렌더링할 수 없습니다.</p>
+      </div>
+    </section>
+
+    <!-- SocialProof -->
+    <section id="social-proof" class="styleguide-section">
+      <h3 class="styleguide-section-title">SocialProof</h3>
+      <p class="styleguide-description">참여 인원수를 표시하는 카운터</p>
+
+      <div class="styleguide-subsection">
+        <%= render 'components/molecules/social_proof', count: @total_count %>
+      </div>
+    </section>
+
+    <!-- LoadingMessage -->
+    <section id="loading-message" class="styleguide-section">
+      <h3 class="styleguide-section-title">LoadingMessage</h3>
+      <p class="styleguide-description">AI 분석 중 표시되는 메시지</p>
+
+      <div class="styleguide-subsection">
+        <%= render 'components/molecules/loading_message', messages: ['AI가 사진을 분석 중...', '흑역사 패턴 감지 중...', '예언 생성 중...'] %>
+      </div>
+    </section>
+
+    <!-- ResultItem -->
+    <section id="result-item" class="styleguide-section">
+      <h3 class="styleguide-section-title">ResultItem</h3>
+      <p class="styleguide-description">예측 결과 아이템</p>
+
+      <div class="styleguide-subsection">
+        <% @predictions.each do |prediction| %>
+          <%= render 'components/molecules/result_item',
+              emoji: prediction[:emoji],
+              category: prediction[:category],
+              text: prediction[:text] %>
+        <% end %>
+      </div>
+    </section>
+
+    <!-- ShareButtonGroup -->
+    <section id="share-button-group" class="styleguide-section">
+      <h3 class="styleguide-section-title">ShareButtonGroup</h3>
+      <p class="styleguide-description">소셜 공유 버튼 그룹</p>
+
+      <div class="styleguide-subsection">
+        <%= render 'components/molecules/share_button_group', share_url: 'https://cringe-prophet.com/result/123' %>
+      </div>
+    </section>
+
+    <!-- StepIndicator -->
+    <section id="step-indicator" class="styleguide-section">
+      <h3 class="styleguide-section-title">StepIndicator</h3>
+      <p class="styleguide-description">단계 진행 표시기</p>
+      <div class="styleguide-demo-box">
+        <p class="styleguide-note">⚠️ StepIndicator는 Typography 컴포넌트 문제로 여기서 직접 렌더링할 수 없습니다.</p>
+      </div>
+    </section>
+
+    <!-- ========================================
+         ORGANISMS
+         ======================================== -->
+    <h2 class="styleguide-category">🦠 Organisms</h2>
+
+    <!-- HeroSection -->
+    <section id="hero-section" class="styleguide-section">
+      <h3 class="styleguide-section-title">HeroSection</h3>
+      <p class="styleguide-description">메인 페이지 히어로 영역</p>
+      <div class="styleguide-demo-box">
+        <p class="styleguide-note">⚠️ HeroSection은 Typography 컴포넌트 문제로 여기서 직접 렌더링할 수 없습니다.</p>
+      </div>
+    </section>
+
+    <!-- UploadForm -->
+    <section id="upload-form" class="styleguide-section">
+      <h3 class="styleguide-section-title">UploadForm</h3>
+      <p class="styleguide-description">사진 업로드 폼</p>
+      <div class="styleguide-demo-box">
+        <p class="styleguide-note">⚠️ UploadForm은 내부 컴포넌트 의존성 문제로 여기서 직접 렌더링할 수 없습니다.</p>
+      </div>
+    </section>
+
+    <!-- LoadingScreen -->
+    <section id="loading-screen" class="styleguide-section">
+      <h3 class="styleguide-section-title">LoadingScreen</h3>
+      <p class="styleguide-description">AI 분석 로딩 화면</p>
+      <div class="styleguide-demo-box">
+        <p class="styleguide-note">⚠️ LoadingScreen은 내부 컴포넌트 의존성 문제로 여기서 직접 렌더링할 수 없습니다.</p>
+      </div>
+    </section>
+
+    <!-- ResultCard -->
+    <section id="result-card" class="styleguide-section">
+      <h3 class="styleguide-section-title">ResultCard</h3>
+      <p class="styleguide-description">분석 결과 카드</p>
+      <div class="styleguide-demo-box">
+        <p class="styleguide-note">⚠️ ResultCard는 Typography 컴포넌트 문제로 여기서 직접 렌더링할 수 없습니다.</p>
+      </div>
+    </section>
+
+    <!-- ShareSection -->
+    <section id="share-section" class="styleguide-section">
+      <h3 class="styleguide-section-title">ShareSection</h3>
+      <p class="styleguide-description">공유 및 다운로드 영역</p>
+      <div class="styleguide-demo-box">
+        <p class="styleguide-note">⚠️ ShareSection은 내부 컴포넌트 의존성 문제로 여기서 직접 렌더링할 수 없습니다.</p>
+      </div>
+    </section>
+
+    <!-- RetryPrompt -->
+    <section id="retry-prompt" class="styleguide-section">
+      <h3 class="styleguide-section-title">RetryPrompt</h3>
+      <p class="styleguide-description">재시도 프롬프트</p>
+      <div class="styleguide-demo-box">
+        <p class="styleguide-note">⚠️ RetryPrompt는 Typography 컴포넌트 문제로 여기서 직접 렌더링할 수 없습니다.</p>
+      </div>
+    </section>
+  </main>
+</div>
+
+<style>
+  /* Styleguide Layout - 16personalities Color Palette */
+  .styleguide {
+    display: flex;
+    min-height: 100vh;
+    background: var(--color-bg, #0d0b14);
+  }
+
+  .styleguide-toc {
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 240px;
+    height: 100vh;
+    background: var(--color-surface, #16131f);
+    border-right: 1px solid var(--color-surface-lighter, #2a2536);
+    padding: 24px;
+    overflow-y: auto;
+  }
+
+  .styleguide-title {
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--color-white, #fff);
+    margin-bottom: 24px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid var(--color-surface-lighter, #2a2536);
+  }
+
+  .styleguide-toc-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+
+  .styleguide-toc-list li {
+    margin-bottom: 8px;
+  }
+
+  .styleguide-toc-section {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--color-gray-500, #7e778e);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-top: 20px;
+    margin-bottom: 12px;
+  }
+
+  .styleguide-toc-list li:first-child.styleguide-toc-section {
+    margin-top: 0;
+  }
+
+  .styleguide-toc-list a {
+    color: var(--color-gray-300, #d4d0dc);
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.2s;
+  }
+
+  .styleguide-toc-list a:hover {
+    color: var(--color-primary-400, #b092c4);
+  }
+
+  .styleguide-content {
+    margin-left: 240px;
+    padding: 40px;
+    flex: 1;
+  }
+
+  .styleguide-category {
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--color-white, #fff);
+    margin-bottom: 32px;
+    padding-bottom: 16px;
+    border-bottom: 2px solid var(--color-primary-500, #88619a);
+  }
+
+  .styleguide-section {
+    background: var(--color-surface, #16131f);
+    border-radius: 12px;
+    padding: 24px;
+    margin-bottom: 32px;
+  }
+
+  .styleguide-section-title {
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--color-white, #fff);
+    margin-bottom: 8px;
+  }
+
+  .styleguide-description {
+    color: var(--color-gray-500, #7e778e);
+    font-size: 14px;
+    margin-bottom: 24px;
+  }
+
+  .styleguide-subsection {
+    margin-bottom: 24px;
+  }
+
+  .styleguide-subsection:last-child {
+    margin-bottom: 0;
+  }
+
+  .styleguide-subsection h4 {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--color-gray-300, #d4d0dc);
+    margin-bottom: 16px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+
+  .styleguide-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    align-items: center;
+  }
+
+  .styleguide-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .styleguide-icon-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+    gap: 16px;
+  }
+
+  .styleguide-icon-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    padding: 16px;
+    background: var(--color-surface-light, #1f1b2a);
+    border-radius: 8px;
+  }
+
+  .styleguide-icon-item span {
+    font-size: 12px;
+    color: var(--color-gray-500, #7e778e);
+  }
+
+  .styleguide-demo-box {
+    background: var(--color-surface-light, #1f1b2a);
+    border-radius: 8px;
+    padding: 32px;
+    min-height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .styleguide-note {
+    color: var(--color-gray-500, #7e778e);
+    font-size: 14px;
+    text-align: center;
+  }
+
+  .styleguide-loading-preview {
+    background: var(--color-bg, #0d0b14);
+    border-radius: 8px;
+    padding: 32px;
+  }
+
+  /* Typography Classes Demo */
+  .text-h1 { font-size: 36px; font-weight: 700; color: var(--color-white, #fff); line-height: 1.2; margin: 0; }
+  .text-h2 { font-size: 24px; font-weight: 600; color: var(--color-white, #fff); line-height: 1.3; margin: 0; }
+  .text-h3 { font-size: 20px; font-weight: 600; color: var(--color-white, #fff); line-height: 1.4; margin: 0; }
+  .text-body { font-size: 16px; font-weight: 400; color: var(--color-white, #fff); line-height: 1.5; margin: 0; }
+  .text-caption { font-size: 14px; color: var(--color-gray-500, #7e778e); display: block; margin: 0; }
+  .text-label { font-size: 14px; font-weight: 500; color: var(--color-white, #fff); display: block; margin: 0; }
+  .text-muted { color: var(--color-gray-500, #7e778e) !important; }
+  .text-primary { color: var(--color-primary-500, #88619a) !important; }
+  .text-secondary { color: var(--color-secondary-400, #4298b4) !important; }
+  .text-gradient {
+    background: linear-gradient(135deg, var(--color-primary-500, #88619a), var(--color-primary-400, #b092c4));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  /* Color Palette Styles */
+  .styleguide-color-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .styleguide-color-swatch {
+    width: 60px;
+    height: 60px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 11px;
+    font-weight: 600;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+  }
+
+  .styleguide-color-swatch span {
+    text-align: center;
+  }
+
+  .styleguide-color-large {
+    width: 120px;
+    height: 80px;
+    font-size: 10px;
+  }
+
+  .styleguide-color-large span {
+    line-height: 1.4;
+  }
+</style>

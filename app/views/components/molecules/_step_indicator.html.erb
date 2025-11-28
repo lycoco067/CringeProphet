@@ -1,0 +1,30 @@
+<%
+  current ||= 1
+  total ||= 3
+  labels ||= ['사진 선택', '나이 입력', '결과 확인']
+  html_class ||= ''
+
+  current_label = labels[current - 1] if labels.present? && current <= labels.length
+
+  classes = ['step-indicator']
+  classes << html_class if html_class.present?
+%>
+
+<div class="<%= classes.join(' ') %>">
+  <div class="step-indicator-header">
+    <%
+      step_text = "#{current}/#{total}"
+      step_text += " · #{current_label}" if current_label.present?
+    %>
+    <%= render 'components/atoms/typography',
+        variant: 'caption',
+        color: 'muted',
+        text: step_text
+    %>
+  </div>
+
+  <%= render 'components/atoms/progress_bar',
+      current: current,
+      total: total
+  %>
+</div>

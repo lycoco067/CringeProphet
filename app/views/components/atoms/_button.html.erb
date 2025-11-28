@@ -1,0 +1,37 @@
+<%
+  variant ||= 'primary'
+  size ||= 'md'
+  text ||= ''
+  icon ||= nil
+  icon_position ||= 'right'
+  full_width ||= false
+  disabled ||= false
+  loading ||= false
+  type ||= 'button'
+  data ||= {}
+  html_class ||= ''
+
+  classes = ['btn', "btn-#{size}", "btn-#{variant}"]
+  classes << 'btn-full' if full_width
+  classes << html_class if html_class.present?
+%>
+
+<%
+  data_attrs = data.map { |key, value| "data-#{key.to_s.dasherize}=\"#{value}\"" }.join(' ')
+  disabled_attr = (disabled || loading) ? 'disabled' : nil
+%>
+<button type="<%= type %>" class="<%= classes.join(' ') %>" <%= disabled_attr %> <%= data_attrs.html_safe %>>
+  <% if loading %>
+    <span class="spinner spinner-sm spinner-white"></span>
+  <% else %>
+    <% if icon && icon_position == 'left' %>
+      <%= render 'components/atoms/icon', name: icon, size: 'md' %>
+    <% end %>
+
+    <%= text %>
+
+    <% if icon && icon_position == 'right' %>
+      <%= render 'components/atoms/icon', name: icon, size: 'md' %>
+    <% end %>
+  <% end %>
+</button>

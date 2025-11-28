@@ -1,0 +1,105 @@
+{
+  "$schema": "https://design-tokens.org/schema",
+  "$description": "Semantic effects - shadows, transitions, and visual effects",
+  "semantic": {
+    "shadow": {
+      "card": {
+        "$value": "{shadow.sm}",
+        "$type": "boxShadow",
+        "$description": "Default card elevation"
+      },
+      "card-hover": {
+        "$value": "{shadow.md}",
+        "$type": "boxShadow",
+        "$description": "Card hover state"
+      },
+      "dropdown": {
+        "$value": "{shadow.lg}",
+        "$type": "boxShadow",
+        "$description": "Dropdowns, popovers"
+      },
+      "modal": {
+        "$value": "{shadow.xl}",
+        "$type": "boxShadow",
+        "$description": "Modal dialogs"
+      },
+      "button": {
+        "$value": "{shadow.xs}",
+        "$type": "boxShadow",
+        "$description": "Button elevation"
+      },
+      "input": {
+        "$value": "{shadow.inner}",
+        "$type": "boxShadow",
+        "$description": "Input fields"
+      },
+      "focus-ring": {
+        "$value": "{shadow.focus}",
+        "$type": "boxShadow",
+        "$description": "Focus indicator"
+      }
+    },
+    "radius": {
+      "button": {
+        "$value": "{radius.base}",
+        "$type": "borderRadius"
+      },
+      "input": {
+        "$value": "{radius.base}",
+        "$type": "borderRadius"
+      },
+      "card": {
+        "$value": "{radius.lg}",
+        "$type": "borderRadius"
+      },
+      "badge": {
+        "$value": "{radius.full}",
+        "$type": "borderRadius"
+      },
+      "avatar": {
+        "$value": "{radius.full}",
+        "$type": "borderRadius"
+      },
+      "modal": {
+        "$value": "{radius.xl}",
+        "$type": "borderRadius"
+      }
+    },
+    "transition": {
+      "fast": {
+        "$value": "150ms ease-out",
+        "$type": "transition",
+        "$description": "Micro-interactions"
+      },
+      "base": {
+        "$value": "200ms ease-out",
+        "$type": "transition",
+        "$description": "Default transitions"
+      },
+      "slow": {
+        "$value": "300ms ease-out",
+        "$type": "transition",
+        "$description": "Page transitions"
+      },
+      "slower": {
+        "$value": "500ms ease-in-out",
+        "$type": "transition",
+        "$description": "Complex animations"
+      }
+    },
+    "opacity": {
+      "disabled": {
+        "$value": "0.5",
+        "$type": "opacity"
+      },
+      "hover": {
+        "$value": "0.8",
+        "$type": "opacity"
+      },
+      "overlay": {
+        "$value": "0.6",
+        "$type": "opacity"
+      }
+    }
+  }
+}

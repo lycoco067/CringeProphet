@@ -1,0 +1,43 @@
+%>
+
+<%
+  retry_path ||= '/'
+  share_url ||= request.original_url rescue ''
+  html_class ||= ''
+
+  classes = ['retry-prompt']
+  classes << html_class if html_class.present?
+%>
+
+<div class="<%= classes.join(' ') %>">
+  <!-- Retry Button -->
+  <%= render 'components/atoms/button',
+      variant: 'secondary',
+      size: 'lg',
+      full_width: true,
+      href: retry_path
+  do %>
+    <%= render 'components/atoms/icon', name: 'refresh-cw', size: 'md' %>
+    다시 해보기
+  <% end %>
+
+  <!-- Invite Friend -->
+  <div class="retry-prompt-invite">
+    <%= render 'components/atoms/typography',
+        variant: 'body',
+        align: 'center',
+        color: 'muted',
+        text: '친구 흑역사도 궁금하지 않아? 👀'
+    %>
+
+    <%= render 'components/atoms/button',
+        variant: 'ghost',
+        size: 'md',
+        full_width: true,
+        data: { action: 'share#inviteFriend', 'share-url': share_url }
+    do %>
+      <%= render 'components/atoms/icon', name: 'users', size: 'md' %>
+      친구 흑역사도 보기
+    <% end %>
+  </div>
+</div>

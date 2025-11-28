@@ -1,0 +1,20 @@
+%>
+
+<%
+  emoji ||= '✨'
+  category ||= ''
+  prediction ||= ''
+  index ||= 0
+  html_class ||= ''
+
+  classes = ['result-item']
+  classes << html_class if html_class.present?
+%>
+
+<div
+  class="<%= classes.join(' ') %>"
+  style="--index: <%= index %>;"
+>
+  <span class="result-item-emoji"><%= emoji %></span>
+  <span class="result-item-prediction"><%= prediction %></span>
+</div>

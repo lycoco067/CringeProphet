@@ -1,0 +1,13 @@
+%>
+
+<%
+  size ||= 'md'
+  color ||= 'primary'
+  html_class ||= ''
+
+  classes = ['spinner', "spinner-#{size}"]
+  classes << 'spinner-white' if color == 'white'
+  classes << html_class if html_class.present?
+%>
+
+<div class="<%= classes.join(' ') %>"></div>

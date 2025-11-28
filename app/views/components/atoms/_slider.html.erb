@@ -1,0 +1,16 @@
+<%
+  min ||= 0
+  max ||= 100
+  value ||= 50
+  step ||= 1
+  name ||= 'slider'
+  data ||= {}
+  html_class ||= ''
+
+  classes = ['slider']
+  classes << html_class if html_class.present?
+
+  data_attrs = data.map { |key, val| "data-#{key.to_s.dasherize}=\"#{val}\"" }.join(' ')
+%>
+
+<input type="range" class="<%= classes.join(' ') %>" name="<%= name %>" min="<%= min %>" max="<%= max %>" value="<%= value %>" step="<%= step %>" <%= data_attrs.html_safe %>>

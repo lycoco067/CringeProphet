@@ -1,0 +1,461 @@
+/**
+ * SCSS Variables
+ * 16Personalities-inspired Design System
+ *
+ * Usage in Rails + SCSS:
+ * @import 'tokens/generated/variables';
+ * .card { background: $color-bg-surface; }
+ */
+
+// ============================================
+// BASE TOKENS - Colors
+// ============================================
+
+// Neutrals
+$color-white: #FFFFFF;
+$color-black: #1A1A2E;
+
+// Gray Scale
+$color-gray-50: #FAFBFC;
+$color-gray-100: #F4F5F7;
+$color-gray-200: #E8EAED;
+$color-gray-300: #D1D5DB;
+$color-gray-400: #9CA3AF;
+$color-gray-500: #6B7280;
+$color-gray-600: #4B5563;
+$color-gray-700: #374151;
+$color-gray-800: #1F2937;
+$color-gray-900: #111827;
+
+// Gray Map
+$grays: (
+  "50": $color-gray-50,
+  "100": $color-gray-100,
+  "200": $color-gray-200,
+  "300": $color-gray-300,
+  "400": $color-gray-400,
+  "500": $color-gray-500,
+  "600": $color-gray-600,
+  "700": $color-gray-700,
+  "800": $color-gray-800,
+  "900": $color-gray-900,
+);
+
+// Primary - Indigo
+$color-primary-50: #EEF2FF;
+$color-primary-100: #E0E7FF;
+$color-primary-200: #C7D2FE;
+$color-primary-300: #A5B4FC;
+$color-primary-400: #818CF8;
+$color-primary-500: #6366F1;
+$color-primary-600: #4F46E5;
+$color-primary-700: #4338CA;
+$color-primary-800: #3730A3;
+$color-primary-900: #312E81;
+$color-primary: $color-primary-500;
+
+// Primary Map
+$primaries: (
+  "50": $color-primary-50,
+  "100": $color-primary-100,
+  "200": $color-primary-200,
+  "300": $color-primary-300,
+  "400": $color-primary-400,
+  "500": $color-primary-500,
+  "600": $color-primary-600,
+  "700": $color-primary-700,
+  "800": $color-primary-800,
+  "900": $color-primary-900,
+);
+
+// Secondary - Purple
+$color-secondary-50: #F5F3FF;
+$color-secondary-100: #EDE9FE;
+$color-secondary-200: #DDD6FE;
+$color-secondary-300: #C4B5FD;
+$color-secondary-400: #A78BFA;
+$color-secondary-500: #8B5CF6;
+$color-secondary-600: #7C3AED;
+$color-secondary-700: #6D28D9;
+$color-secondary-800: #5B21B6;
+$color-secondary-900: #4C1D95;
+$color-secondary: $color-secondary-500;
+
+// 16Personalities Type Colors
+$color-personality-analyst: #88619A;
+$color-personality-diplomat: #33A474;
+$color-personality-sentinel: #4298B4;
+$color-personality-explorer: #E4AE3A;
+
+$personality-types: (
+  "analyst": $color-personality-analyst,
+  "diplomat": $color-personality-diplomat,
+  "sentinel": $color-personality-sentinel,
+  "explorer": $color-personality-explorer,
+);
+
+// Status Colors
+$color-success-light: #D1FAE5;
+$color-success: #10B981;
+$color-success-dark: #059669;
+
+$color-warning-light: #FEF3C7;
+$color-warning: #F59E0B;
+$color-warning-dark: #D97706;
+
+$color-error-light: #FEE2E2;
+$color-error: #EF4444;
+$color-error-dark: #DC2626;
+
+$color-info-light: #DBEAFE;
+$color-info: #3B82F6;
+$color-info-dark: #2563EB;
+
+// ============================================
+// BASE TOKENS - Typography
+// ============================================
+
+// Font Families
+$font-family-heading: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+$font-family-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+$font-family-mono: 'JetBrains Mono', 'Fira Code', 'SF Mono', Consolas, monospace;
+
+// Font Sizes
+$font-size-xs: 0.75rem;    // 12px
+$font-size-sm: 0.875rem;   // 14px
+$font-size-base: 1rem;     // 16px
+$font-size-lg: 1.125rem;   // 18px
+$font-size-xl: 1.25rem;    // 20px
+$font-size-2xl: 1.5rem;    // 24px
+$font-size-3xl: 1.875rem;  // 30px
+$font-size-4xl: 2.25rem;   // 36px
+$font-size-5xl: 3rem;      // 48px
+$font-size-6xl: 3.75rem;   // 60px
+
+$font-sizes: (
+  "xs": $font-size-xs,
+  "sm": $font-size-sm,
+  "base": $font-size-base,
+  "lg": $font-size-lg,
+  "xl": $font-size-xl,
+  "2xl": $font-size-2xl,
+  "3xl": $font-size-3xl,
+  "4xl": $font-size-4xl,
+  "5xl": $font-size-5xl,
+  "6xl": $font-size-6xl,
+);
+
+// Font Weights
+$font-weight-normal: 400;
+$font-weight-medium: 500;
+$font-weight-semibold: 600;
+$font-weight-bold: 700;
+
+// Line Heights
+$line-height-none: 1;
+$line-height-tight: 1.25;
+$line-height-snug: 1.375;
+$line-height-normal: 1.5;
+$line-height-relaxed: 1.625;
+$line-height-loose: 2;
+
+// ============================================
+// BASE TOKENS - Spacing
+// ============================================
+
+$spacing-0: 0;
+$spacing-px: 1px;
+$spacing-0-5: 0.125rem;   // 2px
+$spacing-1: 0.25rem;      // 4px
+$spacing-1-5: 0.375rem;   // 6px
+$spacing-2: 0.5rem;       // 8px
+$spacing-2-5: 0.625rem;   // 10px
+$spacing-3: 0.75rem;      // 12px
+$spacing-4: 1rem;         // 16px
+$spacing-5: 1.25rem;      // 20px
+$spacing-6: 1.5rem;       // 24px
+$spacing-8: 2rem;         // 32px
+$spacing-10: 2.5rem;      // 40px
+$spacing-12: 3rem;        // 48px
+$spacing-16: 4rem;        // 64px
+$spacing-20: 5rem;        // 80px
+$spacing-24: 6rem;        // 96px
+$spacing-32: 8rem;        // 128px
+
+$spacings: (
+  "0": $spacing-0,
+  "px": $spacing-px,
+  "0-5": $spacing-0-5,
+  "1": $spacing-1,
+  "1-5": $spacing-1-5,
+  "2": $spacing-2,
+  "2-5": $spacing-2-5,
+  "3": $spacing-3,
+  "4": $spacing-4,
+  "5": $spacing-5,
+  "6": $spacing-6,
+  "8": $spacing-8,
+  "10": $spacing-10,
+  "12": $spacing-12,
+  "16": $spacing-16,
+  "20": $spacing-20,
+  "24": $spacing-24,
+  "32": $spacing-32,
+);
+
+// ============================================
+// BASE TOKENS - Border Radius
+// ============================================
+
+$radius-none: 0;
+$radius-sm: 0.25rem;      // 4px
+$radius-base: 0.5rem;     // 8px
+$radius-md: 0.75rem;      // 12px
+$radius-lg: 1rem;         // 16px
+$radius-xl: 1.5rem;       // 24px
+$radius-2xl: 2rem;        // 32px
+$radius-full: 9999px;
+
+// ============================================
+// BASE TOKENS - Shadows
+// ============================================
+
+$shadow-none: none;
+$shadow-xs: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+$shadow-sm: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px -1px rgba(0, 0, 0, 0.1);
+$shadow-base: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1);
+$shadow-md: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -4px rgba(0, 0, 0, 0.1);
+$shadow-lg: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+$shadow-xl: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+$shadow-inner: inset 0 2px 4px 0 rgba(0, 0, 0, 0.05);
+$shadow-focus: 0 0 0 3px rgba(99, 102, 241, 0.4);
+$shadow-focus-error: 0 0 0 3px rgba(239, 68, 68, 0.4);
+
+// ============================================
+// BASE TOKENS - Breakpoints
+// ============================================
+
+$breakpoint-xs: 320px;
+$breakpoint-sm: 640px;
+$breakpoint-md: 768px;
+$breakpoint-lg: 1024px;
+$breakpoint-xl: 1280px;
+$breakpoint-2xl: 1536px;
+
+$breakpoints: (
+  "xs": $breakpoint-xs,
+  "sm": $breakpoint-sm,
+  "md": $breakpoint-md,
+  "lg": $breakpoint-lg,
+  "xl": $breakpoint-xl,
+  "2xl": $breakpoint-2xl,
+);
+
+// Container Widths
+$container-sm: 640px;
+$container-md: 768px;
+$container-lg: 1024px;
+$container-xl: 1200px;
+
+// ============================================
+// SEMANTIC TOKENS - Colors
+// ============================================
+
+// Backgrounds
+$color-bg-primary: $color-white;
+$color-bg-secondary: $color-gray-50;
+$color-bg-surface: $color-white;
+$color-bg-elevated: $color-white;
+$color-bg-muted: $color-gray-100;
+$color-bg-accent: $color-primary-50;
+$color-bg-inverse: $color-gray-900;
+
+// Text
+$color-text-primary: $color-gray-900;
+$color-text-secondary: $color-gray-600;
+$color-text-tertiary: $color-gray-500;
+$color-text-muted: $color-gray-400;
+$color-text-inverse: $color-white;
+$color-text-accent: $color-primary-600;
+$color-text-on-accent: $color-white;
+
+// Borders
+$color-border-default: $color-gray-200;
+$color-border-muted: $color-gray-100;
+$color-border-strong: $color-gray-300;
+$color-border-focus: $color-primary-500;
+$color-border-error: $color-error;
+
+// Interactive
+$color-accent-default: $color-primary-500;
+$color-accent-hover: $color-primary-600;
+$color-accent-active: $color-primary-700;
+$color-accent-muted: $color-primary-100;
+
+// ============================================
+// SEMANTIC TOKENS - Effects
+// ============================================
+
+$shadow-card: $shadow-sm;
+$shadow-card-hover: $shadow-md;
+$shadow-dropdown: $shadow-lg;
+$shadow-modal: $shadow-xl;
+$shadow-button: $shadow-xs;
+$shadow-input: $shadow-inner;
+$shadow-focus-ring: $shadow-focus;
+
+$radius-button: $radius-base;
+$radius-input: $radius-base;
+$radius-card: $radius-lg;
+$radius-badge: $radius-full;
+$radius-avatar: $radius-full;
+$radius-modal: $radius-xl;
+
+// Transitions
+$transition-fast: 150ms ease-out;
+$transition-base: 200ms ease-out;
+$transition-slow: 300ms ease-out;
+$transition-slower: 500ms ease-in-out;
+
+// Opacity
+$opacity-disabled: 0.5;
+$opacity-hover: 0.8;
+$opacity-overlay: 0.6;
+
+// ============================================
+// COMPONENT TOKENS - Card
+// ============================================
+
+$card-bg: $color-bg-surface;
+$card-border: $color-border-muted;
+$card-border-width: 1px;
+$card-radius: $radius-card;
+$card-shadow: $shadow-card;
+$card-padding: $spacing-6;
+$card-padding-sm: $spacing-4;
+$card-padding-lg: $spacing-8;
+
+// ============================================
+// COMPONENT TOKENS - Button
+// ============================================
+
+$btn-font-family: $font-family-body;
+$btn-font-weight: $font-weight-medium;
+$btn-radius: $radius-button;
+$btn-transition: $transition-fast;
+
+// Button Primary
+$btn-primary-bg: $color-primary-500;
+$btn-primary-text: $color-white;
+$btn-primary-bg-hover: $color-primary-600;
+$btn-primary-bg-active: $color-primary-700;
+
+// Button Secondary
+$btn-secondary-bg: $color-secondary-500;
+$btn-secondary-text: $color-white;
+$btn-secondary-bg-hover: $color-secondary-600;
+
+// Button Sizes
+$btn-height-xs: 1.75rem;
+$btn-height-sm: 2rem;
+$btn-height-md: 2.5rem;
+$btn-height-lg: 3rem;
+$btn-height-xl: 3.5rem;
+
+// ============================================
+// COMPONENT TOKENS - Input
+// ============================================
+
+$input-bg: $color-white;
+$input-text: $color-text-primary;
+$input-border: $color-border-default;
+$input-border-width: 1px;
+$input-radius: $radius-input;
+$input-shadow: $shadow-input;
+$input-placeholder: $color-text-muted;
+$input-border-focus: $color-primary-500;
+$input-border-error: $color-error;
+
+// Input Sizes
+$input-height-sm: 2rem;
+$input-height-md: 2.5rem;
+$input-height-lg: 3rem;
+
+// ============================================
+// COMPONENT TOKENS - Header
+// ============================================
+
+$header-bg: $color-white;
+$header-height: 4rem;
+$header-shadow: $shadow-sm;
+$header-z-index: 50;
+
+// ============================================
+// COMPONENT TOKENS - Layout
+// ============================================
+
+$container-padding-mobile: $spacing-4;
+$container-padding-tablet: $spacing-6;
+$container-padding-desktop: $spacing-8;
+
+$grid-columns: 12;
+$grid-gap-sm: $spacing-4;
+$grid-gap-md: $spacing-6;
+$grid-gap-lg: $spacing-8;
+
+// ============================================
+// MIXINS
+// ============================================
+
+// Media Query Mixins
+@mixin breakpoint-up($bp) {
+  @media (min-width: map-get($breakpoints, $bp)) {
+    @content;
+  }
+}
+
+@mixin breakpoint-down($bp) {
+  @media (max-width: (map-get($breakpoints, $bp) - 1px)) {
+    @content;
+  }
+}
+
+// Card Mixin
+@mixin card($variant: 'base') {
+  background: $card-bg;
+  border-radius: $card-radius;
+  box-shadow: $card-shadow;
+  transition: $transition-base;
+
+  @if $variant == 'elevated' {
+    box-shadow: $shadow-md;
+  }
+
+  @if $variant == 'outlined' {
+    box-shadow: none;
+    border: 1px solid $color-border-default;
+  }
+}
+
+// Button Mixin
+@mixin button-variant($bg, $text, $bg-hover, $bg-active) {
+  background-color: $bg;
+  color: $text;
+  transition: $btn-transition;
+
+  &:hover {
+    background-color: $bg-hover;
+  }
+
+  &:active {
+    background-color: $bg-active;
+  }
+}
+
+// Focus Ring Mixin
+@mixin focus-ring($color: $color-primary-500) {
+  &:focus {
+    outline: none;
+    box-shadow: 0 0 0 3px rgba($color, 0.4);
+  }
+}

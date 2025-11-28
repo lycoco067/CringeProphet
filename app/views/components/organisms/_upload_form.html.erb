@@ -1,0 +1,102 @@
+%>
+
+<%
+  form_url ||= '#'
+  back_path ||= '#'
+  step ||= 1
+  total_steps ||= 2
+  preview_url ||= nil
+  age ||= 13
+  html_class ||= ''
+
+  step_labels = ['사진 선택', '나이 입력']
+
+  classes = ['upload-form', 'page-container']
+  classes << html_class if html_class.present?
+%>
+
+<div class="<%= classes.join(' ') %>" data-controller="upload-form">
+  <!-- Header with back button -->
+  <header class="page-header">
+    <%= link_to back_path, class: 'page-back-btn' do %>
+      <%= render 'components/atoms/icon', name: 'arrow-left', size: 'md' %>
+      뒤로
+    <% end %>
+  </header>
+
+  <!-- Step Indicator -->
+  <%= render 'components/molecules/step_indicator',
+      current: step,
+      total: total_steps,
+      labels: step_labels
+  %>
+
+  <%= form_with url: form_url, method: :post, local: false, data: { 'upload-form-target': 'form' }, html: { class: 'upload-form-content' } do |f| %>
+
+    <% if step == 1 %>
+      <!-- Step 1: Photo Upload -->
+      <div class="upload-form-step fade-in-up">
+        <%= render 'components/molecules/file_uploader',
+            name: 'photo',
+            accept: 'image/*',
+            max_size_mb: 10,
+            preview_url: preview_url,
+            data: {
+              controller: 'file-upload',
+              action: 'file-upload:selected->upload-form#onFileSelected'
+            }
+        %>
+      </div>
+
+      <div class="upload-form-actions">
+        <%= render 'components/atoms/button',
+            variant: 'primary',
+            size: 'lg',
+            full_width: true,
+            disabled: preview_url.blank?,
+            data: { action: 'upload-form#nextStep', 'upload-form-target': 'nextBtn' }
+        do %>
+          다음
+          <%= render 'components/atoms/icon', name: 'arrow-right', size: 'md' %>
+        <% end %>
+      </div>
+
+    <% else %>
+      <!-- Step 2: Age Selection -->
+      <div class="upload-form-step fade-in-up">
+        <% if preview_url.present? %>
+          <div class="upload-form-preview">
+            <%= render 'components/atoms/image',
+                src: preview_url,
+                alt: '업로드한 사진',
+                size: 'md',
+                rounded: 'lg',
+                object_fit: 'cover'
+            %>
+          </div>
+        <% end %>
+
+        <%= render 'components/molecules/age_selector',
+            value: age,
+            min_age: 5,
+            max_age: 30,
+            name: 'age',
+            data: { controller: 'age-selector' }
+        %>
+      </div>
+
+      <div class="upload-form-actions">
+        <%= render 'components/atoms/button',
+            variant: 'primary',
+            size: 'lg',
+            full_width: true,
+            type: 'submit'
+        do %>
+          <%= render 'components/atoms/icon', name: 'sparkles', size: 'md' %>
+          예언 받기
+        <% end %>
+      </div>
+    <% end %>
+
+  <% end %>
+</div>

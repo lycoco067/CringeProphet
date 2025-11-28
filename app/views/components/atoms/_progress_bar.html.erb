@@ -1,0 +1,19 @@
+<%
+  current ||= 0
+  total ||= 100
+  indeterminate ||= false
+  html_class ||= ''
+
+  percentage = total > 0 ? (current.to_f / total * 100).round : 0
+
+  classes = ['progress-bar']
+  classes << 'progress-bar-indeterminate' if indeterminate
+  classes << html_class if html_class.present?
+%>
+
+<div class="<%= classes.join(' ') %>">
+  <div
+    class="progress-bar-fill"
+    style="<%= indeterminate ? '' : "width: #{percentage}%;" %>"
+  ></div>
+</div>

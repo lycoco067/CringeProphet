@@ -1,0 +1,32 @@
+%>
+
+<%
+  default_messages = [
+    "과거를 들여다보는 중...",
+    "흑역사 발굴 중...",
+    "민망함 수치 측정 중...",
+    "기억 저편을 뒤지는 중...",
+    "예언 수정구슬 닦는 중...",
+    "당신의 과거가 보여요..."
+  ]
+
+  messages ||= default_messages
+  interval ||= 2000
+  html_class ||= ''
+
+  classes = ['loading-message']
+  classes << html_class if html_class.present?
+%>
+
+<div
+  class="<%= classes.join(' ') %>"
+  data-controller="loading-message"
+  data-loading-message-interval-value="<%= interval %>"
+  data-loading-message-messages-value="<%= messages.to_json %>"
+>
+  <%= render 'components/atoms/spinner', size: 'lg', color: 'primary' %>
+
+  <p class="loading-message-text" data-loading-message-target="text">
+    <%= messages.first %>
+  </p>
+</div>

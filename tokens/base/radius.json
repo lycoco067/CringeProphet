@@ -1,0 +1,45 @@
+{
+  "$schema": "https://design-tokens.org/schema",
+  "$description": "Border radius - soft, friendly corners inspired by 16Personalities",
+  "radius": {
+    "none": {
+      "$value": "0",
+      "$type": "borderRadius"
+    },
+    "sm": {
+      "$value": "0.25rem",
+      "$type": "borderRadius",
+      "$description": "4px - Subtle rounding"
+    },
+    "base": {
+      "$value": "0.5rem",
+      "$type": "borderRadius",
+      "$description": "8px - Default buttons, inputs"
+    },
+    "md": {
+      "$value": "0.75rem",
+      "$type": "borderRadius",
+      "$description": "12px - Cards, modals"
+    },
+    "lg": {
+      "$value": "1rem",
+      "$type": "borderRadius",
+      "$description": "16px - Large cards"
+    },
+    "xl": {
+      "$value": "1.5rem",
+      "$type": "borderRadius",
+      "$description": "24px - Hero sections"
+    },
+    "2xl": {
+      "$value": "2rem",
+      "$type": "borderRadius",
+      "$description": "32px - Feature cards"
+    },
+    "full": {
+      "$value": "9999px",
+      "$type": "borderRadius",
+      "$description": "Pills, avatars"
+    }
+  }
+}

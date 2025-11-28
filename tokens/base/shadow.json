@@ -1,0 +1,55 @@
+{
+  "$schema": "https://design-tokens.org/schema",
+  "$description": "Box shadows - subtle, layered depth for clean UI",
+  "shadow": {
+    "none": {
+      "$value": "none",
+      "$type": "boxShadow"
+    },
+    "xs": {
+      "$value": "0 1px 2px 0 rgba(0, 0, 0, 0.05)",
+      "$type": "boxShadow",
+      "$description": "Subtle lift"
+    },
+    "sm": {
+      "$value": "0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px -1px rgba(0, 0, 0, 0.1)",
+      "$type": "boxShadow",
+      "$description": "Default card shadow"
+    },
+    "base": {
+      "$value": "0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1)",
+      "$type": "boxShadow",
+      "$description": "Elevated elements"
+    },
+    "md": {
+      "$value": "0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -4px rgba(0, 0, 0, 0.1)",
+      "$type": "boxShadow",
+      "$description": "Modals, dropdowns"
+    },
+    "lg": {
+      "$value": "0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1)",
+      "$type": "boxShadow",
+      "$description": "Large cards, popovers"
+    },
+    "xl": {
+      "$value": "0 25px 50px -12px rgba(0, 0, 0, 0.25)",
+      "$type": "boxShadow",
+      "$description": "Overlay elements"
+    },
+    "inner": {
+      "$value": "inset 0 2px 4px 0 rgba(0, 0, 0, 0.05)",
+      "$type": "boxShadow",
+      "$description": "Inset for inputs"
+    },
+    "focus": {
+      "$value": "0 0 0 3px rgba(99, 102, 241, 0.4)",
+      "$type": "boxShadow",
+      "$description": "Focus ring - primary color"
+    },
+    "focus-error": {
+      "$value": "0 0 0 3px rgba(239, 68, 68, 0.4)",
+      "$type": "boxShadow",
+      "$description": "Focus ring - error state"
+    }
+  }
+}

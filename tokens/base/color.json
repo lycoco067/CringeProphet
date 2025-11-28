@@ -1,0 +1,219 @@
+{
+  "$schema": "https://design-tokens.org/schema",
+  "$description": "Base color tokens inspired by 16Personalities clean, vibrant style",
+  "color": {
+    "white": {
+      "$value": "#FFFFFF",
+      "$type": "color"
+    },
+    "black": {
+      "$value": "#1A1A2E",
+      "$type": "color"
+    },
+    "gray": {
+      "50": {
+        "$value": "#FAFBFC",
+        "$type": "color",
+        "$description": "Lightest background"
+      },
+      "100": {
+        "$value": "#F4F5F7",
+        "$type": "color",
+        "$description": "Light background, card hover"
+      },
+      "200": {
+        "$value": "#E8EAED",
+        "$type": "color",
+        "$description": "Borders, dividers"
+      },
+      "300": {
+        "$value": "#D1D5DB",
+        "$type": "color",
+        "$description": "Muted borders"
+      },
+      "400": {
+        "$value": "#9CA3AF",
+        "$type": "color",
+        "$description": "Placeholder text"
+      },
+      "500": {
+        "$value": "#6B7280",
+        "$type": "color",
+        "$description": "Secondary text"
+      },
+      "600": {
+        "$value": "#4B5563",
+        "$type": "color",
+        "$description": "Body text"
+      },
+      "700": {
+        "$value": "#374151",
+        "$type": "color",
+        "$description": "Dark text"
+      },
+      "800": {
+        "$value": "#1F2937",
+        "$type": "color",
+        "$description": "Headings"
+      },
+      "900": {
+        "$value": "#111827",
+        "$type": "color",
+        "$description": "Darkest text"
+      }
+    },
+    "primary": {
+      "50": {
+        "$value": "#EEF2FF",
+        "$type": "color"
+      },
+      "100": {
+        "$value": "#E0E7FF",
+        "$type": "color"
+      },
+      "200": {
+        "$value": "#C7D2FE",
+        "$type": "color"
+      },
+      "300": {
+        "$value": "#A5B4FC",
+        "$type": "color"
+      },
+      "400": {
+        "$value": "#818CF8",
+        "$type": "color"
+      },
+      "500": {
+        "$value": "#6366F1",
+        "$type": "color",
+        "$description": "Primary brand color - vibrant indigo"
+      },
+      "600": {
+        "$value": "#4F46E5",
+        "$type": "color"
+      },
+      "700": {
+        "$value": "#4338CA",
+        "$type": "color"
+      },
+      "800": {
+        "$value": "#3730A3",
+        "$type": "color"
+      },
+      "900": {
+        "$value": "#312E81",
+        "$type": "color"
+      }
+    },
+    "secondary": {
+      "50": {
+        "$value": "#F5F3FF",
+        "$type": "color"
+      },
+      "100": {
+        "$value": "#EDE9FE",
+        "$type": "color"
+      },
+      "200": {
+        "$value": "#DDD6FE",
+        "$type": "color"
+      },
+      "300": {
+        "$value": "#C4B5FD",
+        "$type": "color"
+      },
+      "400": {
+        "$value": "#A78BFA",
+        "$type": "color"
+      },
+      "500": {
+        "$value": "#8B5CF6",
+        "$type": "color",
+        "$description": "Secondary accent - purple"
+      },
+      "600": {
+        "$value": "#7C3AED",
+        "$type": "color"
+      },
+      "700": {
+        "$value": "#6D28D9",
+        "$type": "color"
+      },
+      "800": {
+        "$value": "#5B21B6",
+        "$type": "color"
+      },
+      "900": {
+        "$value": "#4C1D95",
+        "$type": "color"
+      }
+    },
+    "accent": {
+      "teal": {
+        "400": { "$value": "#2DD4BF", "$type": "color" },
+        "500": { "$value": "#14B8A6", "$type": "color" },
+        "600": { "$value": "#0D9488", "$type": "color" }
+      },
+      "amber": {
+        "400": { "$value": "#FBBF24", "$type": "color" },
+        "500": { "$value": "#F59E0B", "$type": "color" },
+        "600": { "$value": "#D97706", "$type": "color" }
+      },
+      "rose": {
+        "400": { "$value": "#FB7185", "$type": "color" },
+        "500": { "$value": "#F43F5E", "$type": "color" },
+        "600": { "$value": "#E11D48", "$type": "color" }
+      },
+      "sky": {
+        "400": { "$value": "#38BDF8", "$type": "color" },
+        "500": { "$value": "#0EA5E9", "$type": "color" },
+        "600": { "$value": "#0284C7", "$type": "color" }
+      }
+    },
+    "personality": {
+      "$description": "16Personalities-inspired type colors",
+      "analyst": {
+        "$value": "#88619A",
+        "$type": "color",
+        "$description": "Purple - Analysts (INTJ, INTP, ENTJ, ENTP)"
+      },
+      "diplomat": {
+        "$value": "#33A474",
+        "$type": "color",
+        "$description": "Green - Diplomats (INFJ, INFP, ENFJ, ENFP)"
+      },
+      "sentinel": {
+        "$value": "#4298B4",
+        "$type": "color",
+        "$description": "Blue - Sentinels (ISTJ, ISFJ, ESTJ, ESFJ)"
+      },
+      "explorer": {
+        "$value": "#E4AE3A",
+        "$type": "color",
+        "$description": "Yellow - Explorers (ISTP, ISFP, ESTP, ESFP)"
+      }
+    },
+    "status": {
+      "success": {
+        "light": { "$value": "#D1FAE5", "$type": "color" },
+        "main": { "$value": "#10B981", "$type": "color" },
+        "dark": { "$value": "#059669", "$type": "color" }
+      },
+      "warning": {
+        "light": { "$value": "#FEF3C7", "$type": "color" },
+        "main": { "$value": "#F59E0B", "$type": "color" },
+        "dark": { "$value": "#D97706", "$type": "color" }
+      },
+      "error": {
+        "light": { "$value": "#FEE2E2", "$type": "color" },
+        "main": { "$value": "#EF4444", "$type": "color" },
+        "dark": { "$value": "#DC2626", "$type": "color" }
+      },
+      "info": {
+        "light": { "$value": "#DBEAFE", "$type": "color" },
+        "main": { "$value": "#3B82F6", "$type": "color" },
+        "dark": { "$value": "#2563EB", "$type": "color" }
+      }
+    }
+  }
+}

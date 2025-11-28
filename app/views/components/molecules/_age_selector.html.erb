@@ -1,0 +1,48 @@
+<%
+  value ||= 13
+  min_age ||= 5
+  max_age ||= 30
+  name ||= 'age'
+  data ||= {}
+  html_class ||= ''
+
+  # 현재 연도 기준 해당 나이였던 연도 계산
+  current_year = Time.current.year
+  year_at_age = current_year - value
+
+  classes = ['age-selector']
+  classes << html_class if html_class.present?
+
+  data_attrs = data.map { |key, val| "data-#{key.to_s.dasherize}=\"#{val}\"" }.join(' ')
+%>
+
+<div class="<%= classes.join(' ') %>" <%= data_attrs.html_safe %>>
+  <%= render 'components/atoms/typography',
+      variant: 'h3',
+      align: 'center',
+      text: '이때 몇 살이었어?'
+  %>
+
+  <div class="age-selector-slider">
+    <%= render 'components/atoms/slider',
+        min: min_age,
+        max: max_age,
+        value: value,
+        step: 1,
+        name: name,
+        data: {
+          action: 'input->age-selector#updateDisplay',
+          'age-selector-target': 'slider'
+        }
+    %>
+  </div>
+
+  <div class="age-selector-display">
+    <span class="age-selector-age" data-age-selector-target="age">
+      <%= value %>살
+    </span>
+    <span class="age-selector-year" data-age-selector-target="year">
+      (<%= year_at_age %>년쯤)
+    </span>
+  </div>
+</div>

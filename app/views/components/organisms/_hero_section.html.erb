@@ -1,0 +1,54 @@
+%>
+
+<%
+  total_count ||= 0
+  start_path ||= '#'
+  html_class ||= ''
+
+  classes = ['hero-section']
+  classes << html_class if html_class.present?
+%>
+
+<section class="<%= classes.join(' ') %>">
+  <!-- Decorative sparkles -->
+  <div class="hero-decoration fade-in">
+    ✨
+  </div>
+
+  <!-- Main Icon -->
+  <div class="hero-icon fade-in-up delay-1">
+    🔮
+  </div>
+
+  <!-- Title with gradient -->
+  <%= render 'components/atoms/typography',
+      variant: 'h1',
+      align: 'center',
+      gradient: true,
+      text: '흑역사 예언자',
+      html_class: 'hero-title fade-in-up delay-2'
+  %>
+
+  <!-- Subtitle -->
+  <p class="hero-subtitle fade-in-up delay-3">
+    과거 사진만 올리면<br>
+    AI가 너의 흑역사를<br>
+    예언해줄게
+  </p>
+
+  <!-- CTA Button -->
+  <div class="fade-in-up delay-4">
+    <%= link_to start_path, class: 'btn btn-lg btn-primary' do %>
+      예언 받으러 가기
+      <i data-lucide="arrow-right" class="w-5 h-5"></i>
+    <% end %>
+  </div>
+
+  <!-- Social Proof -->
+  <div class="hero-social-proof fade-in-up delay-5">
+    <%= render 'components/molecules/social_proof',
+        count: total_count,
+        animated: true
+    %>
+  </div>
+</section>

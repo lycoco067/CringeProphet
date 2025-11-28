@@ -1,0 +1,16 @@
+%>
+
+<%
+  variant ||= 'default'
+  text ||= ''
+  size ||= 'md'
+  html_class ||= ''
+
+  classes = ['badge', "badge-#{variant}"]
+  classes << "badge-#{size}" if size != 'md'
+  classes << html_class if html_class.present?
+%>
+
+<span class="<%= classes.join(' ') %>">
+  <%= text %>
+</span>

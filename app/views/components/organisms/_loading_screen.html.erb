@@ -1,0 +1,28 @@
+%>
+
+<%
+  messages ||= nil
+  html_class ||= ''
+
+  classes = ['loading-screen']
+  classes << html_class if html_class.present?
+%>
+
+<div class="<%= classes.join(' ') %>">
+  <!-- Crystal Ball Animation -->
+  <div class="loading-crystal">
+    🔮
+  </div>
+
+  <!-- Loading Message -->
+  <%= render 'components/molecules/loading_message',
+      messages: messages
+  %>
+
+  <!-- Indeterminate Progress Bar -->
+  <div class="loading-progress">
+    <%= render 'components/atoms/progress_bar',
+        indeterminate: true
+    %>
+  </div>
+</div>

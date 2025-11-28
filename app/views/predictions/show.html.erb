@@ -1,0 +1,9 @@
+<% content_for :title, "예언 결과 - 흑역사 예언자" %>
+
+<%= turbo_stream_from "prediction_#{@prediction.id}" %>
+
+<main class="result-page">
+  <div id="prediction_result">
+    <%= render 'predictions/result', prediction: @prediction %>
+  </div>
+</main>

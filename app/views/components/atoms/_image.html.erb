@@ -1,0 +1,30 @@
+%>
+
+<%
+  src ||= ''
+  alt ||= ''
+  size ||= 'full'
+  rounded ||= 'lg'
+  object_fit ||= 'cover'
+  html_class ||= ''
+
+  size_styles = {
+    'sm' => 'width: 120px; height: 120px;',
+    'md' => 'width: 200px; height: 200px;',
+    'lg' => 'width: 280px; height: 280px;',
+    'full' => 'width: 100%;'
+  }
+
+  classes = ["rounded-#{rounded}"]
+  classes << html_class if html_class.present?
+
+  style = "#{size_styles[size]} object-fit: #{object_fit};"
+%>
+
+<img
+  src="<%= src %>"
+  alt="<%= alt %>"
+  class="<%= classes.join(' ') %>"
+  style="<%= style %>"
+  loading="lazy"
+>
